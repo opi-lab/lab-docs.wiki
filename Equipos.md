@@ -9,6 +9,8 @@ El hardware del que disponemos para montar un sistema de visión artificial es e
 - (1) [NI PCIe-8233][5], 4-Port GigE Vision Frame Grabber with Power over Ethernet
 
 
+
+
 [1]: http://www.baslerweb.com/en/products/area-scan-cameras/ace/aca1300-60gm "Basler Industrial Cameras - ace Series - acA1300-60gm"
 [2]: http://www.baslerweb.com/en/products/area-scan-cameras/ace/aca1300-60gc "Basler Industrial Cameras - ace Series - acA1300-60gc"
 [3]: http://computar.com/product/554/M1614-MP2 "M1614-MP2 : Manual Iris: Megapixel Monofocal: Products: Computar"
