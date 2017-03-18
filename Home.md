@@ -4,3 +4,6 @@ Bienvenido a la wiki de OPILab.
 - [[Software|Software]]: software que utilizamos para procesamiento y adquisición de datos.
 - [[Tutoriales|Tutoriales]]: tutoriales básicos sobre el uso de software y procedimientos de adquisición.
 
+## Contribuciones
+
+Usuarios del OPI-Lab son bienvenidos a contribuir con código, tutoriales, documentación de los equipos o reportes experimentales. Las contribuciones se realizan usando el editor online de la wiki en Github. 
