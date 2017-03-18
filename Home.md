@@ -7,3 +7,5 @@ Bienvenido a la wiki de OPILab.
 ## Contribuciones
 
 Usuarios del OPI-Lab son bienvenidos a contribuir con código, tutoriales, documentación de los equipos o reportes experimentales. Las contribuciones se realizan usando el editor online de la wiki en Github. 
+
+Para hacer una contribución debes estar registrado en Github. Solicita permiso al profesor Andrés Marrugo para que puedas editar y crear páginas de la wiki.
