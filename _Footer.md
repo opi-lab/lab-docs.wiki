@@ -1,0 +1,1 @@
+&copy; 2017 OPI-LAB - [Acerca de nosotros](http://opilab.unitecnologica.edu.co) - <a href="mailto:agmarrugo@utbvirtual.edu.co">Contáctanos</a>
