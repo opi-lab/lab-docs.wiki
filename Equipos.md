@@ -8,6 +8,12 @@ El hardware del que disponemos para montar un sistema de visión artificial es e
 - (1) Objetivo, [Computar M2514-MP][4], 25mm, F1.4, Megapixel.
 - (1) [NI PCIe-8233][5], 4-Port GigE Vision Frame Grabber with Power over Ethernet
 
+## Optomecánica ##
+
+A continuación se listan los equipos y elementos que tenemos para hacer montajes ópticos.
+
+- (4) [Rieles XT66 de 200 mm](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=3664&pn=XT66-200 "XT66 66 mm Optical Construction Rails")
+
 
 
 
