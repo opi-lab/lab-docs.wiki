@@ -7,7 +7,13 @@ Aquí se encuentran algunos tutoriales básicos sobre el manejo de equipos y sof
 
 ## Herramientas de publicación 
 
-- [[Creación de ilustraciones en Inkscape.|Ilustraciones]]
+En general las publicaciones requieren de figuras, ilustraciones de montajes, diagramas, o anotaciones de imágenes generadas en otros programas. La herramienta que más utilizamos es el software libre de dibujo vectorial [Inkscape](). A continuación algunos enlaces útiles.
+
+- [Tutorial breve de Inkscape](http://www.chrishilbig.com/a-crash-course-in-inkscape/)
+- [Curso de cómo diseñar figuras científicas efectivas usando Inkscape y Gimp.](https://bioinformatics-core-shared-training.github.io/effective-figure-design/)
+- [Creación de figuras con calidad de publicación](http://b.nanes.org/figures/)
+- [Cómo añadir LaTeX a figuras en Inkscape](https://pav.iki.fi/software/textext/ "textext — Random Muse")
+- [Cómo recortar una imagen en Inkscape](https://inkscapetutorials.wordpress.com/2014/04/22/inkscape-faq-how-do-i-crop-in-inkscape/ "Inkscape FAQ: How do I crop in Inkscape? – inkscape tutorials blog")
 
 ## Misceláneos ##
 
