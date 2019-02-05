@@ -7,7 +7,7 @@ Aquí se encuentran algunos tutoriales básicos sobre el manejo de equipos y sof
 
 ## Herramientas de publicación 
 
-En general las publicaciones requieren de figuras, ilustraciones de montajes, diagramas, o anotaciones de imágenes generadas en otros programas. La herramienta que más utilizamos es el software libre de dibujo vectorial [Inkscape](). A continuación algunos enlaces útiles.
+En general las publicaciones requieren de figuras, ilustraciones de montajes, diagramas, o anotaciones de imágenes generadas en otros programas. La herramienta que más utilizamos es el software libre de dibujo vectorial [Inkscape](https://inkscape.org/ "Draw Freely | Inkscape"). A continuación algunos enlaces útiles.
 
 - [Tutorial breve de Inkscape](http://www.chrishilbig.com/a-crash-course-in-inkscape/)
 - [Curso de cómo diseñar figuras científicas efectivas usando Inkscape y Gimp.](https://bioinformatics-core-shared-training.github.io/effective-figure-design/)
