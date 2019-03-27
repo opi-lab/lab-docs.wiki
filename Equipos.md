@@ -1,6 +1,6 @@
 ## Vision Hardware ##
 
-El hardware del que disponemos para montar un sistema de visión artificial es el siguiente. Las cámaras son GigE-vision con Power over Ethernet o USB 3.0. Se pueden configurar en Windows/Linux 32/64 Bit (también probadas en OSX).
+El hardware del que disponemos para montar un sistema de visión artificial es el siguiente. Las cámaras son GigE-vision con Power over Ethernet. Se pueden configurar en Windows/Linux 32/64 Bit (también probadas en OSX).
 
 ### Cámaras
 
@@ -35,6 +35,25 @@ A continuación se listan los equipos y elementos que tenemos para hacer montaje
 - (2) [Rieles XT66 de 500 mm.](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=3664&pn=XT66-500 "XT66 66 mm Optical Construction Rails")
 
 
+### Equipos de computo
+
+- (3) Monitor, Dell, [P2411Hb][16], 24''
+- (1) Monitor, Dell, [P2417H][17], 24''
+- (1) Torre, Dell, [Precision Tower 3620][18], RAM de 8 GB, disco duro de 2 TB, procesador Intel Core i7-6700, OS Windows 7.
+- (2) Portátil, acer, [TravelMate P643 series][19], RAM de 4 GB, disco duro de 200 GB, procesador Intel Core i7-3520M, OS Windows 8.1.
+- (1) Portátil, acer, [TravelMate P643 series][19], RAM de 4 GB, disco duro de 500 GB, procesador Intel Core i7-3520M, OS Windows 8.1.
+- (1) Portátil, acer, [TravelMate P643 series][19], RAM de 4 GB, disco duro de 500 GB, procesador Intel Core i7-3520M, OS Ubuntu 16.04.
+
+
+### Proyectores
+
+- (1) Proyector digital, Dell, [M115HD][20], WXGA 1280 x 800.
+- (1) Proyector digital, Optoma, [PK301][21], WVGA 854 x 480.
+- (1) Proyector digital, Texas Instruments, [LightCrafter 4500][22], 912 x 1140.
+- (1) Proyector analógico, Opto Engineering, [LTPRHP3W-W][23].
+
+
+
 
 
 [1]: https://www.baslerweb.com/en/products/cameras/area-scan-cameras/ace/aca1300-60gm/ "Basler Industrial Cameras - ace Series - acA1300-60gm"
@@ -52,3 +71,11 @@ A continuación se listan los equipos y elementos que tenemos para hacer montaje
 [13]: https://www.edmundoptics.com/p/12mm-c-series-fixed-focal-length-lens/14949/ "58001 : Manual Iris: Monofocal: Products: Edmund optics"
 [14]: https://www.nikon.com.mx/nikon-products/product/camera-lenses/af-s-dx-nikkor-35mm-f%252f1.8g.html "AF-S DX NIKKOR : Manual Iris: Monofocal: Products: Nikon"
 [15]: http://sine.ni.com/nips/cds/view/p/lang/es/nid/211211 "NI PCIe-8233 - National Instruments"
+[16]: https://www1.la.dell.com/co/es/corp/Perif%C3%A9ricos-Dell/monitor-dell-p2411h/pd.aspx?refid=monitor-dell-p2411h&s=corp "Dell - P2411Hb"
+[17]: https://accessories.la.dell.com/sna/productdetail.aspx?c=co&l=es&sku=210-AIIM&s=bsd&cs=cobsdt1&redirect=1 "Dell - P2417H"
+[18]: https://www.dell.com/co/empresas/p/precision-t3x20-series-workstation/pd "Dell - Precision Tower 3620"
+[19]: https://www.acer.com/ac/en/IN/content/support-product/4391;-;TravelMate+P643-M "acer - TravelMate P643 series"
+[20]: http://www1.la.dell.com/content/topics/global.aspx/snp/topics/dell-m115hd?c=cr&l=es&cs=crdhs1 "Dell - M115HD"
+[21]: http://www.optoma.com.mx/products/detail/PK301 "Optoma - PK301"
+[22]: http://www.ti.com/tool/DLPLCR4500EVM "Texas Instruments - LightCrafter 4500"
+[23]: https://www.opto-e.es/products/LTPRHP3W-W "Opto Engineering - LTPRHP3W-W"
