@@ -2,6 +2,7 @@ Aquí se encuentran algunos tutoriales básicos sobre el manejo de equipos y sof
 
 ## Equipos
 - [[Adquiriendo imágenes con Labview|Adquisicion Labview]]
+- [Instrucciones para montar las cámaras Basler Ace](https://docs.baslerweb.com/mounting-instructions-(ace-usb-30).html)
 
 ## Software
 
