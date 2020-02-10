@@ -1,6 +1,8 @@
 Aquí se encuentran algunos tutoriales básicos sobre el manejo de equipos y software del laboratorio, así como el manejo de herramientas para la elaboración de artículos.
 
 ## Equipos
+- [[Instalación de cámara USB 3.0|Camera Install USB]]
+- [[Instalación de cámara GigE |Camera Install GigE]]
 - [[Adquiriendo imágenes con Labview|Adquisicion Labview]]
 - [Instrucciones para montar las cámaras Basler Ace](https://docs.baslerweb.com/mounting-instructions-(ace-usb-30).html)
 - [Cómo disparar (trigger) las cámaras](https://docs.baslerweb.com/triggered-image-acquisition.html "Triggered Image Acquisition | Basler")
