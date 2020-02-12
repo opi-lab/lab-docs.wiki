@@ -1,6 +1,6 @@
 ## Vision Hardware ##
 
-El hardware del que disponemos para montar un sistema de visión artificial es el siguiente. Las cámaras son GigE-vision con Power over Ethernet. Se pueden configurar en Windows/Linux 32/64 Bit (también probadas en OSX).
+El hardware del que disponemos para montar un sistema de visión artificial es el siguiente. Las cámaras son GigE-vision con Power over Ethernet (PoE). Se pueden configurar en Windows/Linux 32/64 Bit (también probadas en OSX).
 
 ### Cámaras
 
