@@ -4,7 +4,7 @@ El hardware del que disponemos para montar un sistema de visión artificial es e
 
 ### Cámaras
 
-- (1) Camera, Basler ace, [acA1300-60gm][1], 1282 x 1026, 60fps, Monochrome. -- @(Proyecto Perfilometro).
+- (1) Camera, Basler ace, [acA1300-60gm][1], 1282 x 1026, 60fps, Monochrome. -- @(Proyecto Perfilómetro).
 - (1) Camera, Basler ace, [acA1600-60gm][2], 1602 x 1202, 60fps, Monochrome. -- @(Rafael Orozco).
 - (2) Camera, Basler ace, [acA1300-60gc][3], 1280 x 1024, 60fps, Color. -- @(Proyecto COLCIENCIAS).
 - (2) Camera, Basler ace, [acA1300-200um][4], 1280 x 1024, 203fps, Monochrome. -- @(Proyecto Ultrasonido).
