@@ -42,7 +42,17 @@ La placa adaptadora [Tripod Mount ace][3] viene incorporada con 4 tornillos que 
 
 Al momento de colocar cualquier cámara en el sistema de visión armado, se deben apretar los tornillos en un determinado orden, y así garantizar la alineación óptima del dispositivo. El orden de ejecución depende del tipo de tornillos (M2 o M3) empleados en el esquema.
 
+El diseño de la base de la cámara está compuesto por 4 tornillos M2 y 3 tornillos M3 (ver figura debajo), que pueden ser seleccionados (solamente una clase de tornillo) para adherir el dispositivo a uno de los soportes estandar, en éste caso al Tripod Mount ace descrito previamente. [El esquema de dimensiones y clasificación de tornillos][4] es el siguiente:
+
+<p align="center"> <img src="https://i.imgur.com/fYJv0Lf.png"> </p> 
+
+Es posible si los requerimientos del usuario lo exigen, diseñar un soporte personalizado que se adapte a las condiciones descritas en la figura superior, contemplando la idea de que el módelo que se obtendrá debe ser similar al mostrado a continuación:
+
+<p align="center"> <img src="https://i.imgur.com/IRUwOj2.png"> </p>  
+
 ### 2.3. Conexiones Eléctricas. <a name = "electrical_connections"></a>
+
+Al implementar la tecnología Gigabit Ethernet, el suministro de corriente y voltaje para una cámara GigE debe hacerse a través de este tipo de cable, sin embargo, se debe cumplir con unos requerimientos eléctricos específicos, que se pueden suplir a través de un [PoE Injector][5], que es capaz de entregar la alimentación necesaria para operar correctamente. 
 
 ## 3. Software de Adquisición. <a name = "acquisition"></a>
 
@@ -61,3 +71,7 @@ Al momento de colocar cualquier cámara en el sistema de visión armado, se debe
 [2]: https://www.edmundoptics.com/p/12mm-c-series-fixed-focal-length-lens/14949/ "12mm C Series Fixed Focal Length Lens | Edmund Optics"
 
 [3]: https://www.baslerweb.com/en/products/vision-components/additional-accessories/tripod-mount-ace/ "Tripod Mount ace - Camera Mount Adapter"
+
+[4]: https://www.baslerweb.com/en/sales-support/downloads/document-downloads/basler-ace-gige-cs-mount-cad-technical-drawing/ "Basler ace GigE, CS-Mount - CAD / Technical Drawing | Basler"
+
+[5]: https://www.tp-link.com/us/business-networking/accessory/tl-poe150s/ "TL-POE150S | PoE Injector | TP-Link"
