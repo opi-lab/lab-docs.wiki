@@ -1,4 +1,4 @@
-# INSTALLATION GUIDE - CAMERA GIGE
+# Guía de Instalación - Cámara GigE
 
 **[1. Introducción.](#introduction)**
 <br/>**[2. Configuración de la Cámara.](#setting)**
