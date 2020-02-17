@@ -48,13 +48,19 @@ El diseño de la base de la cámara está compuesto por 4 tornillos M2 y 3 torni
 
 Es posible si los requerimientos del usuario lo exigen, diseñar un soporte personalizado que se adapte a las condiciones descritas en la figura superior, contemplando la idea de que el módelo que se obtendrá debe ser similar al mostrado a continuación:
 
-<p align="center"> <img src="https://i.imgur.com/IRUwOj2.png"> </p>  
+<p align="center"> <img src="https://i.imgur.com/barAG6T.png" class = "img-responsive" height = "333" width = "622" alt = ""> </p> 
 
 ### 2.3. Conexiones Eléctricas. <a name = "electrical_connections"></a>
 
-Al implementar la tecnología Gigabit Ethernet, el suministro de corriente y voltaje para una cámara GigE debe hacerse a través de este tipo de cable, sin embargo, se debe cumplir con unos requerimientos eléctricos específicos, que se pueden suplir a través de un [PoE Injector][5], que es capaz de entregar la alimentación necesaria para operar correctamente. 
+Al implementar la tecnología Gigabit Ethernet, el suministro de corriente y voltaje para una cámara GigE debe hacerse a través de este tipo de cable, sin embargo, se debe cumplir con unos requerimientos eléctricos específicos, que se pueden suplir a través de un [PoE Injector][5] (Power over Ethernet), que es capaz de entregar la alimentación necesaria para operar correctamente. 
+
+<!--- <a href="https://www.tp-link.com/us/business-networking/accessory/tl-poe150s/" title="TL-POE150S | PoE Injector | TP-Link">PoE Injector</a> -->
 
 El PoE Injector TL-POE150S se encarga de inyectar la corriente eléctrica al cable Ethernet, quien transmitira la información de datos y la corriente eléctrica hasta el dispositivo final. Si la IP de la cámara no soporta tecnología PoE, se requerira el uso de un splitter PoE externo.
+
+El proceso de adquisición de imagenes controlado por el usuario solo requiere energizar a través del cable de red precedido por el PoE Injector, quien a su vez es alimentado por un adaptador a través de la terminal DC. No obstante, si se desea sincronizar el disparo con un trigger externo, como sería el caso de un proyector u otra cámara, es necesario transmitir la señal de activación por el pin trigger-in y el pin tierra (GND) ubicados en la zona posterior.
+
+Un esquema con las conexiones eléctricas descritas previamente (sincronización de señal de activación) para la cámara es el siguiente:
 
 ## 3. Software de Adquisición. <a name = "acquisition"></a>
 
