@@ -48,7 +48,7 @@ El diseño de la base de la cámara está compuesto por 4 tornillos M2 y 3 torni
 
 Es posible si los requerimientos del usuario lo exigen, diseñar un soporte personalizado que se adapte a las condiciones descritas en la figura superior, contemplando la idea de que el módelo que se obtendrá debe ser similar al mostrado a continuación:
 
-<p align="center"> <img src="https://i.imgur.com/barAG6T.png" class = "img-responsive" height = "333" width = "622" alt = ""> </p> 
+<p align="center"> <img src="https://i.imgur.com/barAG6T.png" class = "img-responsive" height = "300" width = "550" alt = ""> </p> 
 
 ### 2.3. Conexiones Eléctricas. <a name = "electrical_connections"></a>
 
