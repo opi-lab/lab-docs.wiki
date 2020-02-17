@@ -54,6 +54,8 @@ Es posible si los requerimientos del usuario lo exigen, diseñar un soporte pers
 
 Al implementar la tecnología Gigabit Ethernet, el suministro de corriente y voltaje para una cámara GigE debe hacerse a través de este tipo de cable, sin embargo, se debe cumplir con unos requerimientos eléctricos específicos, que se pueden suplir a través de un [PoE Injector][5], que es capaz de entregar la alimentación necesaria para operar correctamente. 
 
+El PoE Injector TL-POE150S se encarga de inyectar la corriente eléctrica al cable Ethernet, quien transmitira la información de datos y la corriente eléctrica hasta el dispositivo final. Si la IP de la cámara no soporta tecnología PoE, se requerira el uso de un splitter PoE externo.
+
 ## 3. Software de Adquisición. <a name = "acquisition"></a>
 
 ### 3.1. Pylon Viewer. <a name = "pylon"></a>
