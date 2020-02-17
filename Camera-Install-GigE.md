@@ -16,9 +16,7 @@
 
 ## 1. Introducción. <a name = "introduction"></a>
 
-<div style="text-align: justify">
 En la siguiente guía se explica de manera detallada la configuración inicial para una cámara GigE Vision. Se incluye una explicación del montaje mecánico, las conexiones eléctricas, y software de adquisición en Pylon Viewer, Visual Studio C++, MATLAB, LabVIEW.
-</div>
 
 ## 2. Configuración de la Cámara. <a name = "setting"></a>
 
