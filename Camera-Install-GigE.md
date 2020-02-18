@@ -66,6 +66,7 @@ Un esquema con las conexiones eléctricas descritas previamente (sincronización
 
 
 ## 3. Software de Adquisición. <a name = "acquisition"></a>
+> Este apartado de la guía fue diseñado utilizando un sistema operativo Windows.
 
 ### 3.1. Pylon Viewer. <a name = "pylon"></a>
 
