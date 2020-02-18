@@ -62,7 +62,7 @@ El proceso de adquisición de imagenes controlado por el usuario solo requiere e
 
 Un esquema con las conexiones eléctricas descritas previamente (sincronización de señal de activación) para la cámara es el siguiente:
 
-<p align="center"> <img src="https://i.imgur.com/bIlSl9a.png"> </p> 
+<p align="center"> <img src="https://i.imgur.com/bIlSl9a.png" class = "img-responsive" height = "180" width = "600" alt = ""> </p> 
 
 
 ## 3. Software de Adquisición. <a name = "acquisition"></a>
