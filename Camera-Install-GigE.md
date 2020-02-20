@@ -105,6 +105,12 @@ Para que el computador pueda detectar y trabajar correctamente con la cámara Gi
 
 <p align="center"> <img src="https://i.imgur.com/qeYV2mX.png"> </p>
 
+8. Abra Pylon Viewer, en el apartado de dispositivos seleccione la cámara a utilizar (en este caso es la Basler acA1300-6) y seleccione el botón “Open device” al lado del botón “Save”, como se muestra a continuación.
+
+<p align="center"> <img src="https://i.imgur.com/Yz6Smdg.png"> </p>
+
+9. Presione el botón “Single Shot” para capturar una imagen con la cámara.
+
 ### 3.3. C++ (Visual Studio). <a name = "c++"></a>
 
 ### 3.4. MATLAB. <a name = "matlab"></a>
