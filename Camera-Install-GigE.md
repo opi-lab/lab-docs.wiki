@@ -86,6 +86,7 @@ Para que el computador pueda detectar y trabajar correctamente con la cámara Gi
 <p align="center"> <img src="https://i.imgur.com/208Nh4g.png"> </p>
 2.En la ventana de configuración IP, seleccione la cámara GigE para revisar su dirección IP y la máscara de red como se muestra a continuación.
 <p align="center"> <img src="https://i.imgur.com/382UQVb.png"> </p>
+
 > Se puede observar que para la cámara Basler acA 1300-6 la dirección IP es 169.254.115.94 y su marcara de red es 255.255.0.0.
 
 
