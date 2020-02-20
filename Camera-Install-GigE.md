@@ -85,7 +85,7 @@ Para que el computador pueda detectar y trabajar correctamente con la cámara Gi
 1. Conecte la cámara al computador como se indica en el apartado de conexiones eléctricas. Luego, abra Pylon Viewer y en la ventana de herramientas seleccione el apartado de configuración IP como se muestra a continuación.
 <p align="center"> <img src="https://i.imgur.com/208Nh4g.png"> </p>
 2. En la ventana de configuración IP, seleccione la cámara GigE para revisar su dirección IP y la máscara de subred como se muestra a continuación.
-<p align="center"> <img src="https://i.imgur.com/382UQVb.png" class = "img-responsive" height = "320" width = "620" alt = ""> </p>
+<p align="center"> <img src="https://i.imgur.com/382UQVb.png" class = "img-responsive" height = "340" width = "620" alt = ""> </p>
 
 > Se puede observar que para la cámara Basler acA 1300-6 la dirección IP es **169.254.115.94** y su marcara de subred es **255.255.0.0**.
 
