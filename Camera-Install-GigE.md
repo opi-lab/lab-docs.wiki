@@ -85,7 +85,7 @@ Para que el computador pueda detectar y trabajar correctamente con la cámara Gi
 1. Conecte la cámara al computador como se indica en el apartado de conexiones eléctricas. Luego, abra Pylon Viewer y en la ventana de herramientas seleccione el apartado de configuración IP como se muestra a continuación.
 <p align="center"> <img src="https://i.imgur.com/208Nh4g.png"> </p>
 2. En la ventana de configuración IP, seleccione la cámara GigE para revisar su dirección IP y la máscara de subred como se muestra a continuación.
-<p align="center"> <img src="https://i.imgur.com/382UQVb.png" class = "img-responsive" height = "340" width = "620" alt = ""> </p>
+<p align="center"> <img src="https://i.imgur.com/382UQVb.png"</p>
 
 > Se puede observar que para la cámara Basler acA 1300-6 la dirección IP es **169.254.115.94** y su marcara de subred es **255.255.0.0**.
 
@@ -156,6 +156,22 @@ d) Habilite las excepciones de C++ para proyectos de lanzamiento y depuración: 
 7. Después de aplicar y aceptar todos los cambios realizados, se procede a comprobar la existencia de las librerías dentro del entorno de la solución diseñada, a través de la directiva de preprocesador C++ *“#include”* y escribir *“pylon”* dentro de paréntesis angulares. El IDE nos brindará una lista desplegable con los métodos disponibles.
 
 ### 3.4. MATLAB. <a name = "matlab"></a>
+Matlab es un entorno de desarrollo numérico que permite la programación a través de un lenguaje propio, el cual permite desarrollar aplicaciones de adquisición y procesamiento de imágenes. A continuación se detallan las configuraciones iniciales y la instalación de los paquetes requeridos para utilizar la cámara GigE.
+
+1. Abra Matlab y diríjase a la sección de Home, luego seleccione “Get Add-Ons”.
+<p align="center"> <img src="https://imgur.com/d7wReTW.png"> </p>
+
+2. En la ventana de Add-Ons Explorer busque el toolbox de adquisición con hardware GigE Vision (InstalledImage Acquisition Toolbox Support Package for GigE Vision Hardware), luego haga clic en descargar e instalar.
+
+3. En la ventana de comandos de Matlab escriba el comando imaqtool, para abrir la herramienta de adquisición de imágenes.
+
+4. En la herramienta de adquisición de imágenes, seleccione la cámara GigE y elija un formato de adquisición.
+
+<p align="center"> <img src="https://imgur.com/Rhl0hZv.png"> </p>
+
+5. En el panel preview seleccione “Start Preview” para visualizar la imagen de la cámara, y “Start Acquisition” para adquirir una imagen.
+
+<p align="center"> <img src="https://imgur.com/RbwwDYw.png"> </p>
 
 ### 3.5. LabVIEW. <a name = "labview"></a>
 LabView es una plataforma o entorno que permite realizar programación gráfica a través de bloques, y diseñar interfaces gráficas para el usuario de manera sencilla. Además, permite desarrollar software con aplicaciones en visión artificial a través del módulo “Vision Development”. A continuación se detallan las configuraciones para utilizar la cámara GigE con LabView:
