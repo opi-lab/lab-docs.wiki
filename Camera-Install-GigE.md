@@ -125,11 +125,15 @@ Implementar la sintaxis del lenguaje C++ en el IDE de Visual Studio requiere una
 
 2. Una vez se ha descargado, se debe hacer doble click sobre el archivo ejecutable (abrir como administrador), donde empezará a cargar una barra de proceso verde, que al finalizar pide autorización para ingresar al asistente *Visual Studio Installer*, dirijase a la pestaña de disponibles y escoja la versión definitiva (en la imagen de abajo se puede ver que la versión 2019 no está disponible por restricciones del sistema operativo, por lo que se escoge la 2017.)
 
-<p align="center"> <img src="https://i.imgur.com/plMR3QB.png"> </p> 
+<p align="center"> <img src="https://i.imgur.com/plMR3QB.png" class = "img-responsive" height = "358" width = "570" </p> 
 
 3. Luego de presionar el botón de iniciar, se visualiza la página de inicio, en donde se dirige a la pestaña de *Nuevo*, y se selecciona la opción de *Proyecto (Ctrl + Shift + N)* para configurar nuestra primera solución, así:
 
-<p align="center"> <img src="https://i.imgur.com/GgxryVO.png"> </p> 
+<p align="center"> <img src="https://i.imgur.com/GgxryVO.png" class = "img-responsive" height = "332" width = "633"> </p> 
+
+4. Al seleccionar un nuevo proyecto, una nueva ventana desplegable aparecerá, en ella se debe establecer etiquetas como el nombre de la solución, el tipo de aplicación, y la ubicación dentro del ordenador. La casilla para la creación del nuevo directorio se marca para evitar desorden a la hora de insertar los nuevos ficheros en la carpeta de destino, y es importante recordar que debe estar posicionado sobre la pestaña de Visual C++.
+
+<p align="center"> <img src="https://i.imgur.com/PlcP8um.png" class = "img-responsive" height = "414" width = "677"> </p>
 
 ### 3.4. MATLAB. <a name = "matlab"></a>
 
@@ -140,8 +144,6 @@ LabView es una plataforma o entorno que permite realizar programación gráfica 
 2. Modifique el valor de “Packet Size” a un valor menor que el Jumbo Packet.
 
 > Se recomienda un valor de 1500 bytes.
-
-
 
 <!--- REFERENCIAS BIBLIOGRÁFICAS & WEBGRÁFICAS (PRODUCTOS, DEFINICIONES, ETC). -->
 
