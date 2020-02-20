@@ -80,15 +80,30 @@ A continuación, se muestran algunas recomendaciones iniciales antes de realizar
 ### 3.2. Pylon Viewer. <a name = "pylon"></a>
 Pylon Viewer es una plataforma compuesta por un SDK y un conjunto de controladores y herramientas que permiten la utilización de las cámaras Basler (GigE o USB). Pylon Viewer se puede descargar de manera gratuita en la página de Basler. Es importante instalarlo en modo desarrollador y seleccionar la interfaz GigE.
 
-#### 3.2. Configuración en Pylon. <a name = "pylon_config"></a>
+#### 3.2.1. Configuración inicial. <a name = "pylon_config"></a>
 Para que el computador pueda detectar y trabajar correctamente con la cámara GigE, se debe configurar la dirección IP del adaptador de red y de la cámara. La configuración recomendada se detalla a continuación paso por paso:
 1. Conecte la cámara al computador como se indica en el apartado de conexiones eléctricas. Luego, abra Pylon Viewer y en la ventana de herramientas seleccione el apartado de configuración IP como se muestra a continuación.
 <p align="center"> <img src="https://i.imgur.com/208Nh4g.png"> </p>
-2.En la ventana de configuración IP, seleccione la cámara GigE para revisar su dirección IP y la máscara de red como se muestra a continuación.
+2. En la ventana de configuración IP, seleccione la cámara GigE para revisar su dirección IP y la máscara de subred como se muestra a continuación.
 <p align="center"> <img src="https://i.imgur.com/382UQVb.png"> </p>
 
-> Se puede observar que para la cámara Basler acA 1300-6 la dirección IP es 169.254.115.94 y su marcara de red es 255.255.0.0.
+> Se puede observar que para la cámara Basler acA 1300-6 la dirección IP es **169.254.115.94** y su marcara de subred es **255.255.0.0**.
 
+3. Abra la ventana de conexiones de red en el panel de control. Para entrar rápidamente, presione las teclas **Windows + R**, copie el comando *ncpa.cpl* y presiona aceptar.
+
+4. Encuentre la conexión para su adaptador de red que se usa con la cámara.
+
+5. Haga clic derecho en el nombre de la conexión y seleccione propiedades en el menú contextual como se muestra a continuación.
+
+<p align="center"> <img src="https://i.imgur.com/QUWivgZ.png"> </p>
+
+6. En la ventana de propiedades de Ethernet, asegúrese que el controlador de Pylon GigE y el protocolo de internet versión 4 (IPv4), están marcados/habilitados como se muestra en la siguiente imagen.
+
+<p align="center"> <img src="https://i.imgur.com/TbpWRnJ.png"> </p>
+
+7. Abra el panel de propiedades del protocolo de Internet IPv4, seleccione la casilla que dice “Usar la siguiente dirección IP” y copie la misma dirección IP y máscara de red de la cámara GigE que se muestra en el paso 2, y presione aceptar.
+
+<p align="center"> <img src="https://i.imgur.com/qeYV2mX.png"> </p>
 
 ### 3.3. C++ (Visual Studio). <a name = "c++"></a>
 
