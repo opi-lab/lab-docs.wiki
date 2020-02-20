@@ -13,6 +13,7 @@
 <br/>&nbsp;&nbsp;&nbsp;[3.2. Pylon Viewer.](#pylon)
 *<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.2.1. Configuración inicial.](#pylon_config)*
 <br/>&nbsp;&nbsp;&nbsp;[3.3. C++ (Visual Studio).](#c++)
+*<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.2.1. Configuración inicial.](#c++_config)*
 <br/>&nbsp;&nbsp;&nbsp;[3.4. MATLAB.](#matlab)
 <br/>&nbsp;&nbsp;&nbsp;[3.5. LabVIEW.](#labview)
 
@@ -66,7 +67,6 @@ Un esquema con las conexiones eléctricas descritas previamente (sincronización
 
 <p align="center"> <img src="https://i.imgur.com/bIlSl9a.png" class = "img-responsive" height = "180" width = "600" alt = ""> </p> 
 
-
 ## 3. Software de Adquisición. <a name = "acquisition"></a>
 En este apartado de la guía se explica de manera detallada las configuraciones iniciales para la adquisición utilizando la cámara GigE, en los entornos de desarrollo de Pylon Viewer, Visual Studio C++, MATLAB, y LabVIEW.
 > Este apartado de la guía fue diseñado utilizando un sistema operativo Windows.
@@ -113,6 +113,24 @@ Para que el computador pueda detectar y trabajar correctamente con la cámara Gi
 
 ### 3.3. C++ (Visual Studio). <a name = "c++"></a>
 
+Microsoft Visual Studio es un entorno de desarrollo integrado (IDE) capaz de integrarse a sistemas operativos Windows, Linux y Mac OS. Es compatible con múltiples lenguajes de programación, tales como C++, C#, Visual Basic, Java, Python, Ruby, PHP, entre otros.
+
+Visual C++ se encarga del desarrollo de aplicaciones creadas en C y C++ específicamente en Windows OS. Incluye una serie de bibliotecas, un compilador propio y una gama de herramientas, con la posibilidad de extenderse a través de las configuraciones apropiadas. 
+
+#### 3.3.1. Configuración inicial. <a name = "c++_config"></a>
+
+Implementar la sintaxis del lenguaje C++ en el IDE de Visual Studio requiere una serie de configuraciones previas de modo que se enlacen las nuevas librerías y paquetes de Pylon que permiten controlar las acciones a ejecutar por la cámara Basler GigE. Las instrucciones que se deben seguir para la creación de una solución funcional son las siguientes:
+
+1. Inicialmente, se debe dirigir a la plataforma oficial web de [Microsoft Visual Studio][6] y seleccionar la etiqueta Descargar Visual Studio Community 2019, dependiendo del año será la versión disponible, así que el usuario tiene la libertad de elegir el de su preferencia. Para el desarrollo del proyecto descrito aquí se utilizó la versión 2017.
+
+2. Una vez se ha descargado, se debe hacer doble click sobre el archivo ejecutable (abrir como administrador), donde empezará a cargar una barra de proceso verde, que al finalizar pide autorización para ingresar al asistente *Visual Studio Installer*, dirijase a la pestaña de disponibles y escoja la versión definitiva (en la imagen de abajo se puede ver que la versión 2019 no está disponible por restricciones del sistema operativo, por lo que se escoge la 2017.)
+
+<p align="center"> <img src="https://i.imgur.com/plMR3QB.png"> </p> 
+
+3. Luego de presionar el botón de iniciar, se visualiza la página de inicio, en donde se dirige a la pestaña de *Nuevo*, y se selecciona la opción de *Proyecto (Ctrl + Shift + N)* para configurar nuestra primera solución, así:
+
+<p align="center"> <img src="https://i.imgur.com/GgxryVO.png"> </p> 
+
 ### 3.4. MATLAB. <a name = "matlab"></a>
 
 ### 3.5. LabVIEW. <a name = "labview"></a>
@@ -121,7 +139,7 @@ LabView es una plataforma o entorno que permite realizar programación gráfica 
 1. Entre a la aplicación de  LabView “NI MAX” y en la sección de dispositivos e interfaces seleccione la cámara GigE, luego seleccione “Atributos de adquisición” como se muestra a continuación.
 2. Modifique el valor de “Packet Size” a un valor menor que el Jumbo Packet.
 
-> Se recomienda un valor de 1500.
+> Se recomienda un valor de 1500 bytes.
 
 
 
@@ -136,3 +154,5 @@ LabView es una plataforma o entorno que permite realizar programación gráfica 
 [4]: https://www.baslerweb.com/en/sales-support/downloads/document-downloads/basler-ace-gige-cs-mount-cad-technical-drawing/ "Basler ace GigE, CS-Mount - CAD / Technical Drawing | Basler"
 
 [5]: https://www.tp-link.com/us/business-networking/accessory/tl-poe150s/ "TL-POE150S | PoE Injector | TP-Link"
+
+[6]: https://visualstudio.microsoft.com/es "IDE de Visual Studio, editor de código, Azure DevOps y App Center - Visual Studio"
