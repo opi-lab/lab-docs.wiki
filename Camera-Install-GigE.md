@@ -176,8 +176,13 @@ Matlab es un entorno de desarrollo numérico que permite la programación a trav
 ### 3.5. LabVIEW. <a name = "labview"></a>
 LabView es una plataforma o entorno que permite realizar programación gráfica a través de bloques, y diseñar interfaces gráficas para el usuario de manera sencilla. Además, permite desarrollar software con aplicaciones en visión artificial a través del módulo “Vision Development”. A continuación se detallan las configuraciones para utilizar la cámara GigE con LabView:
 
-1. Entre a la aplicación de  LabView “NI MAX” y en la sección de dispositivos e interfaces seleccione la cámara GigE, luego seleccione “Atributos de adquisición” como se muestra a continuación.
-2. Modifique el valor de “Packet Size” a un valor menor que el Jumbo Packet.
+1. Entre a la aplicación de  LabView “NI MAX” y en la sección de dispositivos e interfaces seleccione la cámara GigE.
+
+<p align="center"> <img src="https://imgur.com/zZHRWRw.png"> </p>
+
+2. Seleccione “Atributos de adquisición” como se muestra a continuación.Modifique el valor de “Packet Size” a un valor menor que el Jumbo Packet.
+
+<p align="center"> <img src="https://imgur.com/Tgigm0I.png"> </p>
 
 > Se recomienda un valor de 1500 bytes.
 
