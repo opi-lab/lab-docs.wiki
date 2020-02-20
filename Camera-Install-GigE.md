@@ -9,10 +9,12 @@
 <br/>&nbsp;&nbsp;&nbsp;[2.2. Montaje Mecánico.](#mechanical_assembly)
 <br/>&nbsp;&nbsp;&nbsp;[2.3. Conexiones Eléctricas.](#electrical_connections)
 <br/>**[3. Software de Adquisición.](#acquisition)**
-<br/>&nbsp;&nbsp;&nbsp;[3.1. Pylon Viewer.](#pylon)
-<br/>&nbsp;&nbsp;&nbsp;[3.2. C++ (Visual Studio).](#c++)
-<br/>&nbsp;&nbsp;&nbsp;[3.3. MATLAB.](#matlab)
-<br/>&nbsp;&nbsp;&nbsp;[3.4. LabVIEW.](#labview)
+<br/>&nbsp;&nbsp;&nbsp;[3.1. Recomendaciones Iniciales.](#recommendations)
+<br/>&nbsp;&nbsp;&nbsp;[3.2. Pylon Viewer.](#pylon)
+*<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.2.1. Configuración inicial.](#pylon_config)*
+<br/>&nbsp;&nbsp;&nbsp;[3.3. C++ (Visual Studio).](#c++)
+<br/>&nbsp;&nbsp;&nbsp;[3.4. MATLAB.](#matlab)
+<br/>&nbsp;&nbsp;&nbsp;[3.5. LabVIEW.](#labview)
 
 ## 1. Introducción. <a name = "introduction"></a>
 
@@ -66,15 +68,31 @@ Un esquema con las conexiones eléctricas descritas previamente (sincronización
 
 
 ## 3. Software de Adquisición. <a name = "acquisition"></a>
+En este apartado de la guía se explica de manera detallada las configuraciones iniciales para la adquisición utilizando la cámara GigE, en los entornos de desarrollo de Pylon Viewer, Visual Studio C++, MATLAB, y LabVIEW.
 > Este apartado de la guía fue diseñado utilizando un sistema operativo Windows.
 
-### 3.1. Pylon Viewer. <a name = "pylon"></a>
+### 3.1. Recomendaciones iniciales. <a name = "recommendations"></a>
+A continuación, se muestran algunas recomendaciones iniciales antes de realizar la adquisición con la cámara GigE:
+* Desactivar el Firewall para la conexión de red dedicada a la cámara. (Panel de control → Sistema y seguridad → Firewall de Windows → Desactivar Firewall de Windows.)
+* Actualizar el controlador de red a su última versión.
+* Disponibilidad del adaptador de red Gigabit Ethernet dedicado a la cámara que admita jumbo frames, por lo menos debe tener la capacidad de transmitir 1500 bytes de carga útil (usualmente comprenden valores máximos entre 4000 y 9000 bytes).
 
-### 3.2. C++ (Visual Studio). <a name = "c++"></a>
+### 3.2. Pylon Viewer. <a name = "pylon"></a>
+Pylon Viewer es una plataforma compuesta por un SDK y un conjunto de controladores y herramientas que permiten la utilización de las cámaras Basler (GigE o USB). Pylon Viewer se puede descargar de manera gratuita en la página de Basler. Es importante instalarlo en modo desarrollador y seleccionar la interfaz GigE.
 
-### 3.3. MATLAB. <a name = "matlab"></a>
+#### 3.2. Configuración en Pylon. <a name = "pylon_config"></a>
+Para que el computador pueda detectar y trabajar correctamente con la cámara GigE, se debe configurar la dirección IP del adaptador de red y de la cámara. La configuración recomendada se detalla a continuación paso por paso:
+1. Conecte la cámara al computador como se indica en el apartado de conexiones eléctricas. Luego, abra Pylon Viewer y en la ventana de herramientas seleccione el apartado de configuración IP como se muestra a continuación.
+<p align="center"> <img src="https://i.imgur.com/208Nh4g.png"> </p>
+2.En la ventana de configuración IP, seleccione la cámara GigE para revisar su dirección IP y la máscara de red como se muestra a continuación.
+<p align="center"> <img src="https://i.imgur.com/382UQVb.png"> </p>
 
-### 3.4. LabVIEW. <a name = "labview"></a>
+
+### 3.3. C++ (Visual Studio). <a name = "c++"></a>
+
+### 3.4. MATLAB. <a name = "matlab"></a>
+
+### 3.5. LabVIEW. <a name = "labview"></a>
 
 <!--- REFERENCIAS BIBLIOGRÁFICAS & WEBGRÁFICAS (PRODUCTOS, DEFINICIONES, ETC). -->
 
