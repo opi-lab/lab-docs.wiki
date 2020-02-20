@@ -135,6 +135,26 @@ Implementar la sintaxis del lenguaje C++ en el IDE de Visual Studio requiere una
 
 <p align="center"> <img src="https://i.imgur.com/PlcP8um.png" class = "img-responsive" height = "414" width = "677"> </p>
 
+5. Después de pulsar el botón *Aceptar*, el programa se encarga de generar una nueva solución para un proyecto vacío, dentro de la cuál no habrá archivos añadidos, por lo que se procederá a crear un fichero *“main.cpp (Ctrl + Shift + A)”*, dónde se asignará el método principal, posteriormente, seleccionará la pestaña *Proyecto* en la cinta de herramientas, y dirigirse hasta *Propiedades* y hacer click.
+
+<p align="center"> <img src="https://i.imgur.com/y8EREtW.png" class = "img-responsive" height = "339" width = "778"> </p>
+
+6. Al salir el menu desplegable con las propiedades del proyecto, se deben seguir las instrucciones establecidas por la guía de programación de Pylon, que sirven para compilar correctamente una aplicación de 32 bits, aunque a través de modificaciones avanzadas puede variarse la configuración predeterminada. 
+
+a) Para configurar proyectos de lanzamiento (release) y depuración (debug) agregue los siguientes directorios de inclusión: (Propiedades de configuración → C++ → General → Directorios de inclusión adicionales). Edite el recuadro y coloque: ***$(PYLON_DEV_DIR)\include***;
+
+b) Agregue los siguientes directorios de bibliotecas para los proyectos de lanzamiento y depuración: (Propiedades de configuración → Vinculador → General → Directorios de bibliotecas adicionales). Edite el recuadro y coloque: ***$(PYLON_DEV_DIR)\lib\Win32;***
+
+> *PYLON_DEV_DIR* es un comando que almacena la ruta de instalación del modo desarrollador de Pylon (Pylon Development).
+
+c) Habilite la información del tipo en tiempo de ejecución para configurar proyectos de lanzamiento y depuración: (Propiedades de configuración → Idioma → Habilitar información de tipo en tiempo de ejecución). Despliegue la lista y seleccione la opción: ***SI(/GR)***.
+
+d) Habilite las excepciones de C++ para proyectos de lanzamiento y depuración: (Propiedades de configuración → C++ → Generación de código → Habilitar excepciones de C++). Por defecto el parámetro está configurado: ***SI(/EHsc)***.
+
+> Debe realizar estos procedimientos para todas las configuraciones y plataformas.
+
+7. Después de aplicar y aceptar todos los cambios realizados, se procede a comprobar la existencia de las librerías dentro del entorno de la solución diseñada, a través de la directiva de preprocesador C++ *“#include”* y escribir *“pylon”* dentro de paréntesis angulares. El IDE nos brindará una lista desplegable con los métodos disponibles.
+
 ### 3.4. MATLAB. <a name = "matlab"></a>
 
 ### 3.5. LabVIEW. <a name = "labview"></a>
