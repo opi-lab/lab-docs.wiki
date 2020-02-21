@@ -51,7 +51,7 @@ El diseño de la base de la cámara está compuesto por 4 tornillos M2 y 3 torni
 
 Es posible si los requerimientos del usuario lo exigen, diseñar un soporte personalizado que se adapte a las condiciones descritas en la figura superior, considerando la idea de que el módelo que se obtendrá debe ser similar al mostrado a continuación:
 
-<p align="center"> <img src="https://i.imgur.com/barAG6T.png" class = "img-responsive" height = "300" width = "550" alt = ""> </p> 
+<p align="center"> <img src="https://imgur.com/ILAiD7l.png" class = "img-responsive" height = "300" width = "550" alt = ""> </p> 
 
 ### 2.3. Conexiones Eléctricas. <a name = "electrical_connections"></a>
 
@@ -65,7 +65,7 @@ El proceso de adquisición de imágenes controlado por el usuario solo requiere 
 
 Un esquema con las conexiones eléctricas descritas previamente (sincronización de señal de activación) para la cámara es el siguiente:
 
-<p align="center"> <img src="https://i.imgur.com/bIlSl9a.png" class = "img-responsive" height = "180" width = "600" alt = ""> </p> 
+<p align="center"> <img src="https://imgur.com/Bd6bLHv.png" class = "img-responsive" height = "180" width = "600" alt = ""> </p> 
 
 ## 3. Software de Adquisición. <a name = "acquisition"></a>
 En este apartado de la guía se explica de manera detallada las configuraciones iniciales para la adquisición utilizando la cámara GigE, en los entornos de desarrollo de Pylon Viewer, Visual Studio C++, MATLAB, y LabVIEW.
