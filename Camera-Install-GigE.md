@@ -31,7 +31,7 @@ En la siguiente guía se explica de manera detallada la configuración inicial p
 ### 2.1. Partes y Características. <a name = "parts_features"></a>
 
 #### 2.1.1. Cuerpo de la cámara. <a name = "body_camera"></a>
-La cámara utilizada para el desarrollo de la presente guía es la [Basler acA1300-60gm][1], integrada con un sensor CMOS e2v EV76C560, con una resolución de 1282x1026 px, que entrega 60 fps (frames per second) y es monocromática. Esta cámara cuenta con estándar de interfaz GigE Vision, por lo que requiere una conexión tipo Ethernet.
+La cámara utilizada para el desarrollo de la presente guía es la Basler [acA1300-60gm][1], integrada con un sensor CMOS e2v EV76C560, con una resolución de 1282x1026 px, que entrega 60 fps (frames per second) y es monocromática. Esta cámara cuenta con estándar de interfaz GigE Vision, por lo que requiere una conexión tipo Ethernet.
 
 #### 2.1.2. Objetivo de la cámara. <a name = "lens_camera"></a>
 
@@ -55,11 +55,11 @@ Es posible si los requerimientos del usuario lo exigen, diseñar un soporte pers
 
 ### 2.3. Conexiones Eléctricas. <a name = "electrical_connections"></a>
 
-Al implementar la tecnología Gigabit Ethernet, el suministro de corriente y voltaje para una cámara GigE debe hacerse a través de este tipo de cable, sin embargo, se debe cumplir con unos requerimientos eléctricos específicos, que se pueden suplir a través de un [PoE Injector][5] (Power over Ethernet), que es capaz de entregar la alimentación necesaria para operar correctamente. 
+Al implementar la tecnología Gigabit Ethernet, el suministro de corriente y voltaje para una cámara GigE debe hacerse a través de este tipo de cable, sin embargo, se debe cumplir con unos requerimientos eléctricos específicos, que se pueden suplir a través de un PoE Injector (Power over Ethernet), que es capaz de entregar la alimentación necesaria para operar correctamente. 
 
 <!--- <a href="https://www.tp-link.com/us/business-networking/accessory/tl-poe150s/" title="TL-POE150S | PoE Injector | TP-Link">PoE Injector</a> -->
 
-El PoE Injector TL-POE150S se encarga de inyectar la corriente eléctrica al cable Ethernet, quien transmitirá la información de datos y la señal de alimentación hasta el dispositivo final. Si la IP de la cámara no soporta tecnología PoE, se requerirá el uso de un splitter PoE externo.
+El [PoE Injector TL-POE150S][5] se encarga de inyectar la corriente eléctrica al cable Ethernet, quien transmitirá la información de datos y la señal de alimentación hasta el dispositivo final. Si la IP de la cámara no soporta tecnología PoE, se requerirá el uso de un splitter PoE externo.
 
 El proceso de adquisición de imágenes controlado por el usuario solo requiere energizar a través del cable de red precedido por el PoE Injector, quien a su vez es alimentado por un adaptador a través de la terminal DC. No obstante, si se desea sincronizar el disparo con un trigger externo, como sería el caso de un proyector u otra cámara, es necesario transmitir la señal de activación por el pin trigger-in y el pin tierra (GND) ubicados en la zona posterior.
 
