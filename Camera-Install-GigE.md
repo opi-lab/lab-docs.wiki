@@ -180,7 +180,7 @@ LabView es una plataforma o entorno que permite realizar programación gráfica 
 
 <p align="center"> <img src="https://imgur.com/zZHRWRw.png"> </p>
 
-2. Seleccione “Atributos de adquisición” como se muestra a continuación.Modifique el valor de “Packet Size” a un valor menor que el Jumbo Packet.
+2. Seleccione “Atributos de adquisición” como se muestra a continuación. Modifique el valor de “Packet Size” a un valor menor que el Jumbo Packet.
 
 <p align="center"> <img src="https://imgur.com/Tgigm0I.png"> </p>
 
