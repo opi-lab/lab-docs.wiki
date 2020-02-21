@@ -49,7 +49,7 @@ El diseño de la base de la cámara está compuesto por 4 tornillos M2 y 3 torni
 
 <p align="center"> <img src="https://i.imgur.com/fYJv0Lf.png"> </p> 
 
-Es posible si los requerimientos del usuario lo exigen, diseñar un soporte personalizado que se adapte a las condiciones descritas en la figura superior, contemplando la idea de que el módelo que se obtendrá debe ser similar al mostrado a continuación:
+Es posible si los requerimientos del usuario lo exigen, diseñar un soporte personalizado que se adapte a las condiciones descritas en la figura superior, considerando la idea de que el módelo que se obtendrá debe ser similar al mostrado a continuación:
 
 <p align="center"> <img src="https://i.imgur.com/barAG6T.png" class = "img-responsive" height = "300" width = "550" alt = ""> </p> 
 
@@ -59,9 +59,9 @@ Al implementar la tecnología Gigabit Ethernet, el suministro de corriente y vol
 
 <!--- <a href="https://www.tp-link.com/us/business-networking/accessory/tl-poe150s/" title="TL-POE150S | PoE Injector | TP-Link">PoE Injector</a> -->
 
-El PoE Injector TL-POE150S se encarga de inyectar la corriente eléctrica al cable Ethernet, quien transmitira la información de datos y la corriente eléctrica hasta el dispositivo final. Si la IP de la cámara no soporta tecnología PoE, se requerira el uso de un splitter PoE externo.
+El PoE Injector TL-POE150S se encarga de inyectar la corriente eléctrica al cable Ethernet, quien transmitirá la información de datos y la señal de alimentación hasta el dispositivo final. Si la IP de la cámara no soporta tecnología PoE, se requerirá el uso de un splitter PoE externo.
 
-El proceso de adquisición de imagenes controlado por el usuario solo requiere energizar a través del cable de red precedido por el PoE Injector, quien a su vez es alimentado por un adaptador a través de la terminal DC. No obstante, si se desea sincronizar el disparo con un trigger externo, como sería el caso de un proyector u otra cámara, es necesario transmitir la señal de activación por el pin trigger-in y el pin tierra (GND) ubicados en la zona posterior.
+El proceso de adquisición de imágenes controlado por el usuario solo requiere energizar a través del cable de red precedido por el PoE Injector, quien a su vez es alimentado por un adaptador a través de la terminal DC. No obstante, si se desea sincronizar el disparo con un trigger externo, como sería el caso de un proyector u otra cámara, es necesario transmitir la señal de activación por el pin trigger-in y el pin tierra (GND) ubicados en la zona posterior.
 
 Un esquema con las conexiones eléctricas descritas previamente (sincronización de señal de activación) para la cámara es el siguiente:
 
@@ -75,7 +75,7 @@ En este apartado de la guía se explica de manera detallada las configuraciones 
 A continuación, se muestran algunas recomendaciones iniciales antes de realizar la adquisición con la cámara GigE:
 * Desactivar el Firewall para la conexión de red dedicada a la cámara. (Panel de control → Sistema y seguridad → Firewall de Windows → Desactivar Firewall de Windows.)
 * Actualizar el controlador de red a su última versión.
-* Disponibilidad del adaptador de red Gigabit Ethernet dedicado a la cámara que admita jumbo frames, por lo menos debe tener la capacidad de transmitir 1500 bytes de carga útil (usualmente comprenden valores máximos entre 4000 y 9000 bytes).
+* Disponibilidad del adaptador de red Gigabit Ethernet dedicado a la cámara y que admita jumbo frames, por lo menos debe tener la capacidad de transmitir 1500 bytes de carga útil (usualmente comprenden valores máximos entre 4000 y 9000 bytes).
 
 ### 3.2. Pylon Viewer. <a name = "pylon"></a>
 Pylon Viewer es una plataforma compuesta por un SDK y un conjunto de controladores y herramientas que permiten la utilización de las cámaras Basler (GigE o USB). Pylon Viewer se puede descargar de manera gratuita en la página de Basler. Es importante instalarlo en modo desarrollador y seleccionar la interfaz GigE.
@@ -87,11 +87,11 @@ Para que el computador pueda detectar y trabajar correctamente con la cámara Gi
 2. En la ventana de configuración IP, seleccione la cámara GigE para revisar su dirección IP y la máscara de subred como se muestra a continuación.
 <p align="center"> <img src="https://i.imgur.com/382UQVb.png"</p>
 
-> Se puede observar que para la cámara Basler acA 1300-6 la dirección IP es **169.254.115.94** y su marcara de subred es **255.255.0.0**.
+> Se puede observar que para la cámara Basler acA 1300-6 la dirección IP es **169.254.115.94** y su máscara de subred es **255.255.0.0**.
 
-3. Abra la ventana de conexiones de red en el panel de control. Para entrar rápidamente, presione las teclas **Windows + R**, copie el comando *ncpa.cpl* y presiona aceptar.
+3. Abra la ventana de conexiones de red en el panel de control. Para entrar rápidamente, presione las teclas **Windows + R**, escriba el comando *ncpa.cpl* y presione aceptar.
 
-4. Encuentre la conexión para su adaptador de red que se usa con la cámara.
+4. Encuentre la conexión para su adaptador de red que se utiliza con la cámara.
 
 5. Haga clic derecho en el nombre de la conexión y seleccione propiedades en el menú contextual como se muestra a continuación.
 
@@ -101,7 +101,7 @@ Para que el computador pueda detectar y trabajar correctamente con la cámara Gi
 
 <p align="center"> <img src="https://i.imgur.com/TbpWRnJ.png"> </p>
 
-7. Abra el panel de propiedades del protocolo de Internet IPv4, seleccione la casilla que dice “Usar la siguiente dirección IP” y copie la misma dirección IP y máscara de red de la cámara GigE que se muestra en el paso 2, y presione aceptar.
+7. Abra el panel de propiedades del protocolo de Internet IPv4, seleccione la casilla que dice “Usar la siguiente dirección IP” y copie la misma dirección IP y máscara de subred de la cámara GigE que se muestra en el paso 2, y presione aceptar.
 
 <p align="center"> <img src="https://i.imgur.com/qeYV2mX.png"> </p>
 
@@ -123,7 +123,7 @@ Implementar la sintaxis del lenguaje C++ en el IDE de Visual Studio requiere una
 
 1. Inicialmente, se debe dirigir a la plataforma oficial web de [Microsoft Visual Studio][6] y seleccionar la etiqueta Descargar Visual Studio Community 2019, dependiendo del año será la versión disponible, así que el usuario tiene la libertad de elegir el de su preferencia. Para el desarrollo del proyecto descrito aquí se utilizó la versión 2017.
 
-2. Una vez se ha descargado, se debe hacer doble click sobre el archivo ejecutable (abrir como administrador), donde empezará a cargar una barra de proceso verde, que al finalizar pide autorización para ingresar al asistente *Visual Studio Installer*, dirijase a la pestaña de disponibles y escoja la versión definitiva (en la imagen de abajo se puede ver que la versión 2019 no está disponible por restricciones del sistema operativo, por lo que se escoge la 2017.)
+2. Una vez se ha descargado, se debe hacer doble click sobre el archivo ejecutable (abrir como administrador), donde empezará a cargar una barra de proceso verde, que al finalizar pide autorización para ingresar al asistente *Visual Studio Installer*, diríjase a la pestaña de disponibles y escoja la versión definitiva (en la imagen de abajo se puede ver que la versión 2019 no está disponible por restricciones del sistema operativo, por lo que se escoge la 2017.)
 
 <p align="center"> <img src="https://i.imgur.com/plMR3QB.png" class = "img-responsive" height = "358" width = "570" </p> 
 
@@ -139,7 +139,7 @@ Implementar la sintaxis del lenguaje C++ en el IDE de Visual Studio requiere una
 
 <p align="center"> <img src="https://i.imgur.com/y8EREtW.png" class = "img-responsive" height = "339" width = "778"> </p>
 
-6. Al salir el menu desplegable con las propiedades del proyecto, se deben seguir las instrucciones establecidas por la guía de programación de Pylon, que sirven para compilar correctamente una aplicación de 32 bits, aunque a través de modificaciones avanzadas puede variarse la configuración predeterminada. 
+6. Al salir el menú desplegable con las propiedades del proyecto, se deben seguir las instrucciones establecidas por la guía de programación de Pylon, que sirven para compilar correctamente una aplicación de 32 bits, aunque a través de modificaciones avanzadas puede variarse la configuración predeterminada. 
 
 a) Para configurar proyectos de lanzamiento (release) y depuración (debug) agregue los siguientes directorios de inclusión: (Propiedades de configuración → C++ → General → Directorios de inclusión adicionales). Edite el recuadro y coloque: ***$(PYLON_DEV_DIR)\include***;
 
@@ -161,22 +161,22 @@ Matlab es un entorno de desarrollo numérico que permite la programación a trav
 1. Abra Matlab y diríjase a la sección de Home, luego seleccione “Get Add-Ons”.
 <p align="center"> <img src="https://imgur.com/d7wReTW.png"> </p>
 
-2. En la ventana de Add-Ons Explorer busque el toolbox de adquisición con hardware GigE Vision (InstalledImage Acquisition Toolbox Support Package for GigE Vision Hardware), luego haga clic en descargar e instalar.
+2. En la ventana de Add-Ons Explorer busque el toolbox de adquisición con hardware GigE Vision *(Installed Image Acquisition Toolbox Support Package for GigE Vision Hardware)*, luego haga clic en descargar e instalar.
 
-3. En la ventana de comandos de Matlab escriba el comando imaqtool, para abrir la herramienta de adquisición de imágenes.
+3. En la ventana de comandos de Matlab escriba el comando *imaqtool*, para abrir la herramienta de adquisición de imágenes.
 
 4. En la herramienta de adquisición de imágenes, seleccione la cámara GigE y elija un formato de adquisición.
 
 <p align="center"> <img src="https://imgur.com/Rhl0hZv.png"> </p>
 
-5. En el panel preview seleccione “Start Preview” para visualizar la imagen de la cámara, y “Start Acquisition” para adquirir una imagen.
+5. En el panel *preview* seleccione “Start Preview” para visualizar la imagen de la cámara, y “Start Acquisition” para adquirir una imagen.
 
 <p align="center"> <img src="https://imgur.com/RbwwDYw.png"> </p>
 
 ### 3.5. LabVIEW. <a name = "labview"></a>
 LabView es una plataforma o entorno que permite realizar programación gráfica a través de bloques, y diseñar interfaces gráficas para el usuario de manera sencilla. Además, permite desarrollar software con aplicaciones en visión artificial a través del módulo “Vision Development”. A continuación se detallan las configuraciones para utilizar la cámara GigE con LabView:
 
-1. Entre a la aplicación de  LabView “NI MAX” y en la sección de dispositivos e interfaces seleccione la cámara GigE.
+1. Entre a la aplicación de LabView “NI MAX” y en la sección de dispositivos e interfaces seleccione la cámara GigE.
 
 <p align="center"> <img src="https://imgur.com/zZHRWRw.png"> </p>
 
