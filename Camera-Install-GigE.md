@@ -31,7 +31,7 @@ En la siguiente guía se explica de manera detallada la configuración inicial p
 ### 2.1. Partes y Características. <a name = "parts_features"></a>
 
 #### 2.1.1. Cuerpo de la cámara. <a name = "body_camera"></a>
-La cámara utilizada para el desarrollo de la presente guía es la [Basler acA1300-60gm][1], integrada con un sensor CMOS e2v EV76C560, con una resolución de 1282 px X 1026 px, que entrega 60 fps (frames per second) y es monocromática. Esta cámara cuenta con estándar de interfaz GigE Vision, por lo que requiere una conexión tipo Ethernet.
+La cámara utilizada para el desarrollo de la presente guía es la [Basler acA1300-60gm][1], integrada con un sensor CMOS e2v EV76C560, con una resolución de 1282x1026 px, que entrega 60 fps (frames per second) y es monocromática. Esta cámara cuenta con estándar de interfaz GigE Vision, por lo que requiere una conexión tipo Ethernet.
 
 #### 2.1.2. Objetivo de la cámara. <a name = "lens_camera"></a>
 
