@@ -51,12 +51,30 @@ Es posible si los requerimientos del usuario lo exigen, diseñar un soporte pers
 
 <p align="center"> <img src="https://i.imgur.com/r5sPdmn.png"> </p> 
 
+### 2.3. Conexiones Eléctricas. <a name = "electrical_connections"></a>
+
+La tecnología implementada corresponde a *USB3 Vision*, por lo que el suministro de corriente y voltaje se hace a través de un cable USB. Pero, la entrada de alimentación de la cámara no es la entrada convencional, por lo que será requerido utilizar un cable especial. 
+
+El cable de alimentación utilizado es el [Cable USB 3.0, Micro B][5]. Se denomina así por el tipo de conectores que maneja, el primero se trata del conector USB 3.0 en el lado del PC que brinda una mayor velocidad de procesamiento, mientras que, el segundo corresponde a un conector Micro B con tornillos de bloqueo en el lado de la cámara.
+
+Hay conectores localizados en la paste posterior de la carcasa, aparte del puerto *Micro B*, se ubica un conector de *6 pines* para acceder a las líneas de entrada y salida a la cámara, y en medio, un *indicador LED* de color verde que se activa cuando el dispositivo se enciende.
+
+<p align="center"> <img src="https://i.imgur.com/KAdlbnd.png"> </p> 
+
+El proceso de adquisición de imágenes controlado por el usuario solo requiere energizar a través de la conexión al computador. No obstante, si se desea sincronizar el disparo con un trigger externo, como sería el caso de un proyector u otra cámara, es necesario transmitir la señal de activación por el pin trigger-in y el pin tierra (*GND*) ubicados en la zona posterior.
+
+Un esquema con las conexiones eléctricas descritas previamente (*sincronización de señal de activación*) para la cámara USB 3.0 es el siguiente:
+
+<p align="center"> <img src="https://i.imgur.com/ZmPRVrm.png"> </p> 
+
 <!--- REFERENCIAS BIBLIOGRÁFICAS & WEBGRÁFICAS (PRODUCTOS, DEFINICIONES, ETC). -->
 
 [1]: https://www.baslerweb.com/en/products/cameras/area-scan-cameras/ace/aca1300-200um/ "Basler ace acA1300-200um - Area Scan Camera"
 
-[2]: https://computar.com/product/552/M0814-MP2 "M0814-MP2: Manual Iris - Megapixel Monofocal Lenses"
+[2]: https://computar.com/product/552/M0814-MP2 "M0814-MP2: Manual Iris - Megapixel Monofocal Lenses - Products: Computar"
 
 [3]: https://www.baslerweb.com/en/products/vision-components/additional-accessories/tripod-mount-ace/ "Tripod Mount ace - Camera Mount Adapter"
 
-[4]: https://www.baslerweb.com/en/sales-support/downloads/document-downloads/basler-ace-usb3-c-mount-cad-technical-drawing/ "Basler ace USB3, C-Mount - CAD / Technical Drawing"
+[4]: https://www.baslerweb.com/en/sales-support/downloads/document-downloads/basler-ace-usb3-c-mount-cad-technical-drawing/ "Basler ace USB3, C-Mount - CAD / Technical Drawing | Basler"
+
+[5]: https://www.baslerweb.com/en/products/vision-components/cable/cable-usb-3-0-micro-b-screw-lock-a-3-m/ "Cable USB 3.0, Micro B screw lock/A, 3 m - Data Cable"
