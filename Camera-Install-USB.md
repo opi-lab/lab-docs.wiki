@@ -157,7 +157,7 @@ Matlab es un entorno de desarrollo numérico que permite la programación a trav
 
 ### 3.5. LabVIEW. <a name = "labview"></a>
 
-LabVIEW es una plataforma o entorno que permite realizar programación gráfica a través de bloques, y diseñar interfaces gráficas para el usuario de manera sencilla. Además, permite desarrollar software con aplicaciones en visión artificial a través del módulo “Vision Development”. A continuación se detallan las configuraciones para utilizar la cámara GigE con LabView:
+LabVIEW es una plataforma o entorno que permite realizar programación gráfica a través de bloques, y diseñar interfaces gráficas para el usuario de manera sencilla. Además, permite desarrollar software con aplicaciones en visión artificial a través del módulo “Vision Development”. A continuación se detallan las configuraciones para utilizar la cámara USB con LabVIEW:
 
 1. Con previa instalación de los módulos de *Vision Development* & *Vision Acquisition*, se debe dirigir hacia el ejecutable de LabVIEW que haya instalado y abrirlo. Ahora, seleccione un nuevo proyecto VI, utilice el acceso directo desde el teclado *Ctrl + T* para separar el *Block Diagram* & el *Front Panel* y brindarle un mejor aspecto visual. Haga click derecho en cualquier parte del Block Diagram y siga las instrucciones en la imagen debajo:
 
