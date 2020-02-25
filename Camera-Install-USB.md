@@ -19,7 +19,7 @@
 
 ## 1. Introducción. <a name = "introduction"></a>
 
-En la siguiente guía se explica de manera detallada la configuración inicial para una cámara USB 3.0. Se incluye una explicación del montaje mecánico, las conexiones eléctricas, y software de adquisición en Pylon Viewer, Visual Studio C++, MATLAB, LabVIEW.
+En la siguiente guía se explica de manera detallada la configuración inicial para una cámara USB 3.0 Vision. Se incluye una explicación del montaje mecánico, las conexiones eléctricas, y software de adquisición en Pylon Viewer, Visual Studio C++, MATLAB, LabVIEW.
 
 ## 2. Configuración de la Cámara. <a name = "setting"></a>
 
@@ -57,19 +57,16 @@ Es posible si los requerimientos del usuario lo exigen, diseñar un soporte pers
 
 La tecnología implementada corresponde a USB3 Vision, por lo que el suministro de corriente y voltaje se hace a través de un cable USB. Pero, la entrada de alimentación de la cámara no es la entrada convencional, por lo que será requerido utilizar un cable especial. 
 
-El cable de alimentación utilizado es el Cable USB 3.0, Micro B. Se denomina así por el tipo de conectores que maneja, el primero se trata del conector USB 3.0 en el lado del PC que brinda una mayor velocidad de procesamiento, mientras que, el segundo corresponde a un conector Micro B con tornillos de bloqueo en el lado de la cámara.
+El cable de alimentación utilizado es el Cable [USB 3.0, Micro B][5]. Se denomina así por el tipo de conectores que maneja, el primero se trata del conector USB 3.0 en el lado del PC que brinda una mayor velocidad de procesamiento, mientras que, el segundo corresponde a un conector Micro B con tornillos de bloqueo en el lado de la cámara.
 
 Hay conectores localizados en la paste posterior de la carcasa, aparte del puerto Micro B, se ubica un conector de 6 pines para acceder a las líneas de entrada y salida a la cámara, y en medio, un indicador LED de color verde que se activa cuando el dispositivo se enciende. 
+<p align="center"> <img src="https://imgur.com/mrdz8Aq.png"> </p> 
 
-<!--- <a href="https://www.tp-link.com/us/business-networking/accessory/tl-poe150s/" title="TL-POE150S | PoE Injector | TP-Link">PoE Injector</a> -->
+El proceso de adquisición de imágenes controlado por el usuario solo requiere energizar a través de la conexión al computador. No obstante, si se desea sincronizar el disparo con un trigger externo, como sería el caso de un proyector u otra cámara, es necesario transmitir la señal de activación por el pin trigger-in y el pin tierra (GND) ubicados en la zona posterior.
 
-El [PoE Injector TL-POE150S][5] se encarga de inyectar la corriente eléctrica al cable Ethernet, quien transmitirá la información de datos y la señal de alimentación hasta el dispositivo final. Si la IP de la cámara no soporta tecnología PoE, se requerirá el uso de un splitter PoE externo.
+Un esquema con las conexiones eléctricas descritas previamente (sincronización de señal de activación) para la cámara USB 3.0 es el siguiente:
 
-El proceso de adquisición de imágenes controlado por el usuario solo requiere energizar a través del cable de red precedido por el PoE Injector, quien a su vez es alimentado por un adaptador a través de la terminal DC. No obstante, si se desea sincronizar el disparo con un trigger externo, como sería el caso de un proyector u otra cámara, es necesario transmitir la señal de activación por el pin trigger-in y el pin tierra (GND) ubicados en la zona posterior.
-
-Un esquema con las conexiones eléctricas descritas previamente (sincronización de señal de activación) para la cámara es el siguiente:
-
-<p align="center"> <img src="https://imgur.com/Bd6bLHv.png" class = "img-responsive" height = "170" width = "600" alt = ""> </p> 
+<p align="center"> <img src="https://imgur.com/yzgrbAH.png" class = "img-responsive" height = "180" width = "600" alt = ""> </p> 
 
 ## 3. Software de Adquisición. <a name = "acquisition"></a>
 En este apartado de la guía se explica de manera detallada las configuraciones iniciales para la adquisición utilizando la cámara GigE, en los entornos de desarrollo de Pylon Viewer, Visual Studio C++, MATLAB, y LabVIEW.
@@ -200,6 +197,6 @@ LabView es una plataforma o entorno que permite realizar programación gráfica 
 
 [4]: https://www.baslerweb.com/en/sales-support/downloads/document-downloads/basler-ace-usb3-c-mount-cad-technical-drawing/
 
-[5]: https://www.tp-link.com/us/business-networking/accessory/tl-poe150s/ "TL-POE150S | PoE Injector | TP-Link"
+[5]: https://www.baslerweb.com/en/products/vision-components/cable/cable-usb-3-0-micro-b-screw-lock-a-3-m/
 
 [6]: https://visualstudio.microsoft.com/es "IDE de Visual Studio, editor de código, Azure DevOps y App Center - Visual Studio"
