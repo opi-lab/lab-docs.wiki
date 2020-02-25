@@ -176,15 +176,33 @@ Matlab es un entorno de desarrollo numérico que permite la programación a trav
 ### 3.5. LabVIEW. <a name = "labview"></a>
 LabView es una plataforma o entorno que permite realizar programación gráfica a través de bloques, y diseñar interfaces gráficas para el usuario de manera sencilla. Además, permite desarrollar software con aplicaciones en visión artificial a través del módulo “Vision Development”. A continuación se detallan las configuraciones para utilizar la cámara GigE con LabView:
 
-1. Entre a la aplicación de LabView “NI MAX” y en la sección de dispositivos e interfaces seleccione la cámara GigE.
+1. Con previa instalación de los módulos de *Vision Development* & *Vision Acquisition*, se debe dirigir hacia el ejecutable de LabVIEW que haya instalado y abrirlo. Ahora, seleccione un nuevo proyecto VI, utilice el acceso directo desde el teclado *Ctrl + T* para separar el *Block Diagram* & el *Front Panel* y brindarle un mejor aspecto visual. Haga click derecho en cualquier parte del Block Diagram y siga las instrucciones en la imagen debajo:
 
-<p align="center"> <img src="https://imgur.com/zZHRWRw.png"> </p>
+<p align="center"> <img src="https://i.imgur.com/9iopooJ.png"> </p>
 
-2. Seleccione “Atributos de adquisición” como se muestra a continuación. Modifique el valor de “Packet Size” a un valor menor que el Jumbo Packet.
+2. Seleccione el bloque de *Vision Assistant* y haga doble click sobre ella para abrirla y acceder a una ventana emergente donde se puede visualizar el asistente, ahora, en la esquina superior derecha modifique la selección de *Process Images* hacia *Acquire Images*, tal y como se muestra a continuación:
 
-<p align="center"> <img src="https://imgur.com/Tgigm0I.png"> </p>
+<p align="center"> <img src="https://i.imgur.com/quP58xJ.png"> </p>
 
-> Se recomienda un valor de 1500 bytes.
+3. Se desplegará en la parte inferior izquierda un pequeño panel con 4 opciones disponibles dependiendo de las condiciones de adquisición que requiera, para el caso de la cámara GigE o USB se escoge la opción señalada a continuación:
+
+<p align="center"> <img src="https://i.imgur.com/o5t404g.png"> </p>
+
+4. Se le abrirá un nuevo panel que contiene 2 pestañas *Main* & *Attributes*, en la primera le apareceran los dispositivos de adquisición conectados y disponibles. Seleccionará la referencia para la cámara GigE Vision utilizada como se observa en la imagen:
+
+<p align="center"> <img src="https://i.imgur.com/NO0hLma.png"> </p>
+
+5. Antes de empezar la adquisición de imágenes, es necesario modificar el parámetro *Packet Size*, debido a que, por defecto viene configurado en un valor de 8000 bytes, y se debe recordar que dicha taza de envió de paquetes debe ser menor que los Jumbo Frames del adaptador para la conexión con Gigabit Ethernet. En nuestro caso, el valor máximo de Jumbo Frames corresponde a 4000, para encontrar el parámetro debe activar la casilla *Show All Atrributes* y desplegar la primera etiqueta nombrada por *AcquisitionAttributes* clickeando en el signo (+) en donde se encuentra el dato de interes, debe modificarlo tal y como se muestra debajo:
+
+<p align="center"> <img src="https://i.imgur.com/E18TtMr.png"> </p>
+
+> Se recomienda establecer el PacketSize a una tasa de 1500 bytes para la conexión Ethernet.
+
+6. Se podría empezar ahora la adquisición, sin embargo, para mayor eficacia a la hora de adquirir nuestras imágenes es posible ingresar a la segunda etiqueta nombrada por *CameraAtrributes*, desplegar ahora la pestaña de *AcquisitionTrigger*, diríjase a el parámetro llamado *ExposureTimeAbs* y modificar su valor para permitir una mayor entrada de luz hacia la cámara por medio de la apertura del obturador (ajustar de acuerdo a las condiciones luminosas del sitio), tal y como se observa en la imagen:
+
+<p align="center"> <img src="https://i.imgur.com/ceKa7W0.png"> </p>
+
+7. Coloque cualquier objeto debajo de la cámara y presione el boton de *Acquire Continuos Image* para visualizar los fotogramas en tiempo real, o directamente tomar una sola foto a través del boton ubicado a su izquierda. El resultado de una prueba desarrollada se puede ver en la imagen superior. 
 
 <!--- REFERENCIAS BIBLIOGRÁFICAS & WEBGRÁFICAS (PRODUCTOS, DEFINICIONES, ETC). -->
 
