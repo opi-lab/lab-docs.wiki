@@ -25,11 +25,12 @@ En la siguiente guía se explica de manera detallada la configuración inicial p
 <p align="center"> <img src="https://imgur.com/BJkqJGX.png"> </p>
 
 <!--- SINTAXIS UTILIZADA PARA HACER COMENTARIOS! (NO APARECEN EN EL RESULTADO). -->
-<!--- ![Three Perspective - Camera GigE Vision](https://i.imgur.com/AZcZ5DM.png) -->
+<!--- ![Five Perspective - Camera GigE Vision](https://i.imgur.com/AZcZ5DM.png) -->
 
 ### 2.1. Partes y Características. <a name = "parts_features"></a>
 
 #### 2.1.1. Cuerpo de la cámara. <a name = "body_camera"></a>
+
 La cámara utilizada para el desarrollo de la presente guía es la Basler [acA1300-200um][1], integrada con un sensor CMOS PYTHON 1300, con una resolución de 1280x1024 px, que entrega 203 fps (frames per second) y es monocromática. Esta cámara cuenta con estándar de interfaz USB 3.0, por lo que requiere una conexión tipo USB. 
 
 #### 2.1.2. Objetivo de la cámara. <a name = "lens_camera"></a>
@@ -58,7 +59,8 @@ La tecnología implementada corresponde a USB3 Vision, por lo que el suministro 
 
 El cable de alimentación utilizado es el Cable [USB 3.0, Micro B][5]. Se denomina así por el tipo de conectores que maneja, el primero se trata del conector USB 3.0 en el lado del PC que brinda una mayor velocidad de procesamiento, mientras que, el segundo corresponde a un conector Micro B con tornillos de bloqueo en el lado de la cámara.
 
-Hay conectores localizados en la paste posterior de la carcasa, aparte del puerto Micro B, se ubica un conector de 6 pines para acceder a las líneas de entrada y salida a la cámara, y en medio, un indicador LED de color verde que se activa cuando el dispositivo se enciende. 
+Hay conectores localizados en la paste posterior de la carcasa, aparte del puerto *Micro B*, se ubica un conector de *6 pines* para acceder a las líneas de entrada y salida a la cámara, y en medio, un *indicador LED* de color verde que se activa cuando el dispositivo se enciende. 
+
 <p align="center"> <img src="https://imgur.com/mrdz8Aq.png"> </p> 
 
 El proceso de adquisición de imágenes controlado por el usuario solo requiere energizar a través de la conexión al computador. No obstante, si se desea sincronizar el disparo con un trigger externo, como sería el caso de un proyector u otra cámara, es necesario transmitir la señal de activación por el pin trigger-in y el pin tierra (GND) ubicados en la zona posterior.
@@ -68,31 +70,37 @@ Un esquema con las conexiones eléctricas descritas previamente (sincronización
 <p align="center"> <img src="https://imgur.com/yzgrbAH.png" class = "img-responsive" height = "180" width = "600" alt = ""> </p> 
 
 ## 3. Software de Adquisición. <a name = "acquisition"></a>
+
 En este apartado de la guía se explica de manera detallada las configuraciones iniciales para la adquisición utilizando la cámara GigE, en los entornos de desarrollo de Pylon Viewer, Visual Studio C++, MATLAB, y LabVIEW.
 > Este apartado de la guía fue diseñado utilizando un sistema operativo Windows.
 
 ### 3.1. Pylon Viewer. <a name = "pylon"></a>
-Pylon Viewer es una plataforma compuesta por un SDK y un conjunto de controladores y herramientas que permiten la utilización de las cámaras Basler (GigE o USB). Pylon Viewer se puede descargar de manera gratuita en la página de Basler. Es importante instalarlo en modo desarrollador y seleccionar la interfaz GigE.
+
+*Pylon Viewer* es una plataforma compuesta por un SDK y un conjunto de controladores y herramientas que permiten la utilización de las cámaras Basler (GigE o USB). [Pylon Viewer][6] se puede descargar de manera gratuita en la página de Basler. Es importante instalarlo en modo desarrollador y seleccionar la interfaz USB.
 
 #### 3.2.1. Configuración inicial. <a name = "pylon_config"></a>
-La tecnología USB 3.0 debido a su sencillez de conexión no requiere de ajustes previos, por lo que solamente se necesita asegurarse de contar con puertos USB de alta velocidad 3.0, para tener una mejor experiencia a la hora de la transmisión de datos desde la cámara. Las instrucciones que se deben seguir para la prueba en Pylon Viewer se listan a continuación:
+
+La tecnología USB 3.0 debido a su sencillez de conexión no requiere de ajustes previos, por lo que solamente se necesita asegurarse de contar con puertos USB  3.0 de alta velocidad, para tener una mejor experiencia a la hora de la transmisión de datos desde la cámara. Las instrucciones que se deben seguir para la prueba en Pylon Viewer se listan a continuación:
 
 1. Conecte la cámara al computador tal como se indica en el apartado de conexiones eléctricas. Luego, verifique a través del panel de dispositivos que aparezca en la sección de USB el ID de la cámara, tal como se observa a continuación:
+
 <p align="center"> <img src="https://i.imgur.com/208Nh4g.png"> </p>
+
 2. Ahora se debe seleccionar el botón de Open Device se habilita una ventana en el área de adquisición para imágenes, donde puede optar por tomar una fotografía, o grabar una secuencia de frames (video); es una elección que queda a su preferencia y necesidad de acuerdo a los requerimientos que tenga.
+
 <p align="center"> <img src="https://imgur.com/vAZ8KHF.png"</p>
 
 ### 3.3. C++ (Visual Studio). <a name = "c++"></a>
 
-Microsoft Visual Studio es un entorno de desarrollo integrado (IDE) capaz de integrarse a sistemas operativos Windows, Linux y Mac OS. Es compatible con múltiples lenguajes de programación, tales como C++, C#, Visual Basic, Java, Python, Ruby, PHP, entre otros.
+*Microsoft Visual Studio* es un entorno de desarrollo integrado (IDE) capaz de integrarse a sistemas operativos Windows, Linux y Mac OS. Es compatible con múltiples lenguajes de programación, tales como C++, C#, Visual Basic, Java, Python, Ruby, PHP, entre otros.
 
-Visual C++ se encarga del desarrollo de aplicaciones creadas en C y C++ específicamente en Windows OS. Incluye una serie de bibliotecas, un compilador propio y una gama de herramientas, con la posibilidad de extenderse a través de las configuraciones apropiadas. 
+*Visual C++* se encarga del desarrollo de aplicaciones creadas en C y C++ específicamente en Windows OS. Incluye una serie de bibliotecas, un compilador propio y una gama de herramientas, con la posibilidad de extenderse a través de las configuraciones apropiadas. 
 
 #### 3.3.1. Configuración inicial. <a name = "c++_config"></a>
 
-Implementar la sintaxis del lenguaje C++ en el IDE de Visual Studio requiere una serie de configuraciones previas de modo que se enlacen las nuevas librerías y paquetes de Pylon que permiten controlar las acciones a ejecutar por la cámara Basler GigE. Las instrucciones que se deben seguir para la creación de una solución funcional son las siguientes:
+Implementar la sintaxis del lenguaje C++ en el IDE de Visual Studio requiere una serie de configuraciones previas de modo que se enlacen las nuevas librerías y paquetes de Pylon que permiten controlar las acciones a ejecutar por la cámara Basler USB. Las instrucciones que se deben seguir para la creación de una solución funcional son las siguientes:
 
-1. Inicialmente, se debe dirigir a la plataforma oficial web de [Microsoft Visual Studio][6] y seleccionar la etiqueta Descargar Visual Studio Community 2019, dependiendo del año será la versión disponible, así que el usuario tiene la libertad de elegir el de su preferencia. Para el desarrollo del proyecto descrito aquí se utilizó la versión 2017.
+1. Inicialmente, se debe dirigir a la plataforma oficial web de [Microsoft Visual Studio][7] y seleccionar la etiqueta Descargar Visual Studio Community 2019, dependiendo del año será la versión disponible, así que el usuario tiene la libertad de elegir el de su preferencia. Para el desarrollo del proyecto descrito aquí se utilizó la versión 2017.
 
 2. Una vez se ha descargado, se debe hacer doble click sobre el archivo ejecutable (abrir como administrador), donde empezará a cargar una barra de proceso verde, que al finalizar pide autorización para ingresar al asistente *Visual Studio Installer*, diríjase a la pestaña de disponibles y escoja la versión definitiva (en la imagen de abajo se puede ver que la versión 2019 no está disponible por restricciones del sistema operativo, por lo que se escoge la 2017.)
 
@@ -148,28 +156,43 @@ Matlab es un entorno de desarrollo numérico que permite la programación a trav
 6. Al presionar Start Acquisition, se tomará una foto como la señalada previamente, con la posibilidad de transferirla a otro entorno presionando el botón de Export Data.
 
 ### 3.5. LabVIEW. <a name = "labview"></a>
-LabView es una plataforma o entorno que permite realizar programación gráfica a través de bloques, y diseñar interfaces gráficas para el usuario de manera sencilla. Además, permite desarrollar software con aplicaciones en visión artificial a través del módulo “Vision Development”. A continuación se detallan las configuraciones para utilizar la cámara GigE con LabView:
 
-1. Entre a la aplicación de LabView “NI MAX” y en la sección de dispositivos e interfaces seleccione la cámara GigE.
+LabVIEW es una plataforma o entorno que permite realizar programación gráfica a través de bloques, y diseñar interfaces gráficas para el usuario de manera sencilla. Además, permite desarrollar software con aplicaciones en visión artificial a través del módulo “Vision Development”. A continuación se detallan las configuraciones para utilizar la cámara GigE con LabView:
 
-<p align="center"> <img src="https://imgur.com/zZHRWRw.png"> </p>
+1. Con previa instalación de los módulos de *Vision Development* & *Vision Acquisition*, se debe dirigir hacia el ejecutable de LabVIEW que haya instalado y abrirlo. Ahora, seleccione un nuevo proyecto VI, utilice el acceso directo desde el teclado *Ctrl + T* para separar el *Block Diagram* & el *Front Panel* y brindarle un mejor aspecto visual. Haga click derecho en cualquier parte del Block Diagram y siga las instrucciones en la imagen debajo:
 
-2. Seleccione “Atributos de adquisición” como se muestra a continuación. Modifique el valor de “Packet Size” a un valor menor que el Jumbo Packet.
+<p align="center"> <img src="https://i.imgur.com/9iopooJ.png"> </p>
 
-<p align="center"> <img src="https://imgur.com/Tgigm0I.png"> </p>
+2. Seleccione el bloque de *Vision Assistant* y haga doble click sobre ella para abrirla y acceder a una ventana emergente donde se puede visualizar el asistente, ahora, en la esquina superior derecha modifique la selección de *Process Images* hacia *Acquire Images*, tal y como se muestra a continuación:
 
-> Se recomienda un valor de 1500 bytes.
+<p align="center"> <img src="https://i.imgur.com/quP58xJ.png"> </p>
+
+3. Se desplegará en la parte inferior izquierda un pequeño panel con 4 opciones disponibles dependiendo de las condiciones de adquisición que requiera, para el caso de la cámara GigE o USB se escoge la opción señalada a continuación:
+
+<p align="center"> <img src="https://i.imgur.com/o5t404g.png"> </p>
+
+4. Se le abrirá un nuevo panel que contiene 2 pestañas *Main* & *Attributes*, en la primera le apareceran los dispositivos de adquisición conectados y disponibles. Seleccionará la referencia para la cámara USB3 Vision utilizada como se observa en la imagen:
+
+<p align="center"> <img src="https://i.imgur.com/Y0XheHJ.png"> </p>
+
+5. Se podría empezar ahora la adquisición, sin embargo, para mayor eficacia a la hora de adquirir nuestras imágenes es posible ingresar a la segunda etiqueta nombrada por *CameraAtrributes*, desplegar ahora la pestaña de *AcquisitionControl*, diríjase a el parámetro llamado *ExposureTime* y modificar su valor para permitir una mayor entrada de luz hacia la cámara por medio de la apertura del obturador (ajustar de acuerdo a las condiciones luminosas del sitio), tal y como se observa en la imagen:
+
+<p align="center"> <img src="https://i.imgur.com/vVIfr7x.png"> </p>
+
+6. Coloque cualquier objeto debajo de la cámara y presione el boton de *Acquire Continuos Image* para visualizar los fotogramas en tiempo real, o directamente tomar una sola foto a través del boton ubicado a su izquierda. El resultado de una prueba desarrollada se puede ver en la imagen superior.
 
 <!--- REFERENCIAS BIBLIOGRÁFICAS & WEBGRÁFICAS (PRODUCTOS, DEFINICIONES, ETC). -->
 
-[1]: https://www.baslerweb.com/en/products/cameras/area-scan-cameras/ace/aca1300-200um/
+[1]: https://www.baslerweb.com/en/products/cameras/area-scan-cameras/ace/aca1300-200um/ "Basler ace acA1300-200um | Area Scan Cameras"
 
-[2]: https://computar.com/product/552/M0814-MP2
+[2]: https://computar.com/product/552/M0814-MP2 "M0814-MP2: Manual Iris: Megapixel Monofocal Lenses: Products: Computar"
 
 [3]: https://www.baslerweb.com/en/products/vision-components/additional-accessories/tripod-mount-ace/ "Tripod Mount ace - Camera Mount Adapter"
 
-[4]: https://www.baslerweb.com/en/sales-support/downloads/document-downloads/basler-ace-usb3-c-mount-cad-technical-drawing/
+[4]: https://www.baslerweb.com/en/sales-support/downloads/document-downloads/basler-ace-usb3-c-mount-cad-technical-drawing/ "Basler ace USB3, C-Mount - CAD / Technical Drawing | Basler"
 
-[5]: https://www.baslerweb.com/en/products/vision-components/cable/cable-usb-3-0-micro-b-screw-lock-a-3-m/
+[5]: https://www.baslerweb.com/en/products/vision-components/cable/cable-usb-3-0-micro-b-screw-lock-a-3-m/ "Cable USB 3.0, Micro B screw lock/A, 3 m - Data Cable"
 
-[6]: https://visualstudio.microsoft.com/es "IDE de Visual Studio, editor de código, Azure DevOps y App Center - Visual Studio"
+[6]: https://www.baslerweb.com/en/products/software/pylon-windows/. "Pylon Viewer For Windows | Basler"
+
+[7]: https://visualstudio.microsoft.com/es "IDE de Visual Studio, editor de código, Azure DevOps y App Center - Visual Studio"
