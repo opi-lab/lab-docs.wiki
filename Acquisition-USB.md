@@ -19,7 +19,7 @@ El código para la adquisición simple de imágenes en MATLAB se encuentra en: [
 
 ### 1.2. Visual C++. <a name = "c++"></a>
 
-El algoritmo desarrollado en C++ a través del IDE Visual Studio corresponde a un proceso de adquisición de un determinado número de imágenes de forma secuencial y continua. Se deben cargar previamente las librerías para Pylon, junto al *namespace* que contiene el conjunto de métodos a implementar.
+El algoritmo desarrollado en C++ a través del IDE Visual Studio corresponde a un proceso de adquisición de un determinado número de imágenes de forma secuencial y continua. Se deben cargar previamente las librerías para Pylon.
 
 Se debe establecer la cantidad de imágenes a adquirir, así como la máxima extensión del archivo de salida (PNG), para posteriormente llevar acabo una serie de procedimientos de configuración de la instancia del objeto para la cámara, y proceder a capturar los fotogramas que serán guardados cronológicamente en la carpeta de la solución, todo esto con el debido manejo de excepciones en caso de errores antes o durante la ejecución del programa.
 
