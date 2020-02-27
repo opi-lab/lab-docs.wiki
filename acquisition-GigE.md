@@ -11,7 +11,9 @@
 
 ### 1. MATLAB. <a name = "matlab"></a>
 
-El algoritmo desarrollado en MATLAB corresponde a una transmisión en tiempo real de los datos capturados por la cámara GigE, con un formato por defecto Mono8 (monocromático), configurada con unas propiedades específicas (tiempo de exposición, tamaño para envio de paquetes, entre otras). El usuario puede controlar la adquisición de imágenes a través del teclado, la tecla de la flecha derecha se presiona si se desea capturar una imagen y guardarla en formato PNG con la función *imwrite(frame,path)*, que incluye en el nombre del archivo un codigo único generado mediante el método *rand(x)*; por otro lado, se puede pulsar la tecla de la flecha izquierda para detener el flujo de fotogramas.
+El algoritmo desarrollado en MATLAB corresponde a una transmisión en tiempo real de los datos capturados por la cámara GigE, con un formato por defecto Mono8 (monocromático), configurada con unas propiedades específicas (tiempo de exposición, tamaño para envio de paquetes, entre otras). 
+
+El usuario puede controlar la adquisición de imágenes a través del teclado, la tecla de la flecha derecha se presiona si se desea capturar una imagen y guardarla en formato PNG con la función *imwrite(frame,path)*, que incluye en el nombre del archivo un codigo único generado mediante el método *rand(x)*; por otro lado, se puede pulsar la tecla de la flecha izquierda para detener el flujo de fotogramas.
 
 El código para la adquisición simple de imágenes en MATLAB se encuentra en: [Adquisición de Imágenes - Cámara GigE | MATLAB][1].
 
