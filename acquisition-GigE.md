@@ -27,7 +27,7 @@ El código para la adquisición programada de imágenes en C++ se encuentra en: 
 
 ### 1.3. LabVIEW. <a name = "labview"></a>
 
-El código desarrollado en LabVIEW permite al usuario adquirir una imagen desde una cámara GigE seleccionada. Además, incluye algunos controles donde se puede modificar el valor de tiempo de exposición, elegir una ruta de guardado para la imagen, y seleccionar el formato de la imagen(.png, .jpg, .bmp).
+El código desarrollado en LabVIEW permite al usuario adquirir una imagen desde una cámara GigE seleccionada. Además, incluye algunos controles donde se puede modificar el valor de tiempo de exposición, elegir una ruta de guardado para la imagen, y seleccionar el formato de la imagen (.png, .jpg, .bmp).
 
 El código para la adquisición simple de imágenes en LabView se encuentra en: [Adquisición de Imágenes - Cámara GigE | LabView][3].
 
