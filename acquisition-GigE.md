@@ -9,7 +9,7 @@
 
 <p align="center"> <img src="https://i.imgur.com/8IUu13b.png" class = "img-responsive" height = "222" width = "666"> </p>
 
-### 1. MATLAB. <a name = "matlab"></a>
+### 1.1. MATLAB. <a name = "matlab"></a>
 
 El algoritmo desarrollado en MATLAB corresponde a una transmisión en tiempo real de los datos capturados por la cámara GigE, con un formato por defecto Mono8 (monocromático), configurada con unas propiedades específicas (tiempo de exposición, tamaño para envio de paquetes, entre otras). 
 
@@ -17,9 +17,9 @@ El usuario puede controlar la adquisición de imágenes a través del teclado, l
 
 El código para la adquisición simple de imágenes en MATLAB se encuentra en: [Adquisición de Imágenes - Cámara GigE | MATLAB][1].
 
-### 2. Visual C++. <a name = "c++"></a>
+### 1.2. Visual C++. <a name = "c++"></a>
 
-### 3. LabVIEW. <a name = "labview"></a>
+### 1.3. LabVIEW. <a name = "labview"></a>
 
 <!--- REFERENCIAS BIBLIOGRÁFICAS & WEBGRÁFICAS (PRODUCTOS, DEFINICIONES, ETC). -->
 
