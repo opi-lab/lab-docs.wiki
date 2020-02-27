@@ -28,4 +28,4 @@ El código para la adquisición simple de imágenes en LabView se encuentra en: 
 
 [1]: https://github.com/opi-lab/image_acquisition/blob/master/image_acquisition_camera_gige.m "Image Acquisition - GigE MATLAB"
 
-[2]: https://github.com/opi-lab/image_acquisition/blob/master/image_acquisition_camera_gige.m "Image Acquisition - GigE MATLAB"
+[2]: https://github.com/opi-lab/image_acquisition/blob/master/simple_acquisition.vi
