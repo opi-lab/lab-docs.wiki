@@ -7,7 +7,7 @@
 
 ## 1. Software de Adquisición. <a name = "software_acquisition">
 
-<p align="center"> <img src="https://i.imgur.com/8IUu13b.png" class = "img-responsive" height = "222" width = "666"> </p>
+<p align="center"> <img src="https://i.imgur.com/zTqWwA6.png" class = "img-responsive" height = "222" width = "666"> </p>
 
 ### 1.1. MATLAB. <a name = "matlab"></a>
 
