@@ -20,7 +20,12 @@ El código para la adquisición simple de imágenes en MATLAB se encuentra en: [
 ### 1.2. Visual C++. <a name = "c++"></a>
 
 ### 1.3. LabVIEW. <a name = "labview"></a>
+El código desarrollado en LabView permite al usuario adquirir una imagen desde una cámara GigE seleccionada. Además, incluye algunos controles donde se puede modificar el valor de tiempo de exposición, elegir una ruta de guardado para la imagen, y seleccionar el formato de la imagen(.png, .jpg, .bmp).
+
+El código para la adquisición simple de imágenes en LabView se encuentra en: [Adquisición de Imágenes - Cámara GigE | LabView][2].
 
 <!--- REFERENCIAS BIBLIOGRÁFICAS & WEBGRÁFICAS (PRODUCTOS, DEFINICIONES, ETC). -->
 
 [1]: https://github.com/opi-lab/image_acquisition/blob/master/image_acquisition_camera_gige.m "Image Acquisition - GigE MATLAB"
+
+[2]: https://github.com/opi-lab/image_acquisition/blob/master/image_acquisition_camera_gige.m "Image Acquisition - GigE MATLAB"
