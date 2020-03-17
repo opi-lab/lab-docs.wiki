@@ -3,6 +3,7 @@ Aquí se encuentran algunos tutoriales básicos sobre el manejo de equipos y sof
 ## Equipos
 - [[Instalación de cámara USB 3.0|Camera Install USB]]
 - [[Instalación de cámara GigE |Camera Install GigE]]
+- [[Reconstrucción 3D por Proyección de Franjas|3D reconstruction system through fringe projection]]
 - [[Adquiriendo imágenes con Labview|Adquisicion Labview]]
 - [Instrucciones para montar las cámaras Basler Ace](https://docs.baslerweb.com/mounting-instructions-(ace-usb-30).html)
 - [Cómo disparar (trigger) las cámaras](https://docs.baslerweb.com/triggered-image-acquisition.html "Triggered Image Acquisition | Basler")
