@@ -1,14 +1,14 @@
-<h1 align="center"> SISTEMA DE RECONSTRUCCIÓN 3D POR PROYECCIÓN DE FRANJAS </h1>
+# Sistema Básico de Reconstrucción 3D por Proyección de Franjas
 
 ***
 
 **[1. Introducción.](#introduction)**
 <br/>**[2. Estructura General](#structure)**
 <br/>**[3. Fundamentación Teórica](#theorical)**
-**<br/>&nbsp;&nbsp;&nbsp;&nbsp;[3.1. Técnicas de Extracción de Fase.](#phase_extraction)**
-**<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.1.1. Transformada de Fourier.](#fourier_transform)**
-**<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.1.2. Corrimiento de Fase.](#phase_shifting)**
-**<br/>&nbsp;&nbsp;&nbsp;&nbsp;[3.2. Técnicas de Desenvolvimiento de Fase.](#phase_unwrapping)**
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;[3.1. Técnicas de Extracción de Fase.](#phase_extraction)
+*<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.1.1. Transformada de Fourier.](#fourier_transform)*
+*<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[3.1.2. Corrimiento de Fase.](#phase_shifting)*
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;[3.2. Técnicas de Desenvolvimiento de Fase.](#phase_unwrapping)
 <br/>**[4. Generación de Patrones de Franjas](#pattern_generation)**
 
 ***
@@ -128,3 +128,4 @@ De la anterior ecuación, vemos que es necesario establecer una serie de paráme
 5. Por último, se construye una ventana para graficar la imagen, la cual se mueve a una segunda pantalla (proyector) y se visualiza utilizando la función *`imshow()`* anteriormente mencionada. Para mover la ventana, se recomienda utilizar la función *`movedwindow()`* de la libreria *`Windows.h`*.
 
 ***
+![1](https://latex.codecogs.com/gif.latex?I%28u_%7Bp%7D%2Cv_%7Bp%7D%29%20%5Cleft%20%5C%7B%201%20%5Cright%20%5C%7D)
