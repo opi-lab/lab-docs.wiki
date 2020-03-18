@@ -128,4 +128,3 @@ De la anterior ecuación, vemos que es necesario establecer una serie de paráme
 5. Por último, se construye una ventana para graficar la imagen, la cual se mueve a una segunda pantalla (proyector) y se visualiza utilizando la función *`imshow()`* anteriormente mencionada. Para mover la ventana, se recomienda utilizar la función *`movedwindow()`* de la libreria *`Windows.h`*.
 
 ***
-![1](https://latex.codecogs.com/gif.latex?I%28u_%7Bp%7D%2Cv_%7Bp%7D%29%20%5Cleft%20%5C%7B%201%20%5Cright%20%5C%7D)
