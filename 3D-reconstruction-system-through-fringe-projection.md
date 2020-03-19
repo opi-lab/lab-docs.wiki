@@ -1,4 +1,4 @@
-# Sistema Básico de Reconstrucción 3D por Proyección de Franjas
+<h1 align="center">Sistema Básico de Reconstrucción 3D por Proyección de Franjas</h1> 
 
 ***
 
@@ -15,26 +15,33 @@
 
 <h2 align="center"> 1. Introducción.</h2> <a name = "introduction"></a>
 
-La reconstrucción 3D mediante franjas, consiste en proyectar patrones sinusoidales sobre un objeto o superficie con el fin de recuperar la profundidad {Z}. Su naturaleza no invasiva y sin contacto le brinda un plus a la hora de implementarlo en diferentes campos de aplicación (control de calidad, inspección industrial, etc.) puesto que cuenta con elevada resolución espacial (precisión), velocidad (procesamiento), versatilidad y flexibilidad. El desarrollo del presente instructivo para sistemas de reconstrucción 3D fue realizado en C++.
+<p align="justify">
+La reconstrucción 3D mediante franjas, consiste en proyectar patrones sinusoidales sobre un objeto o superficie con el fin de recuperar la profundidad {Z}. Su naturaleza no invasiva y sin contacto le brinda un plus a la hora de implementarlo en diferentes campos de aplicación (<a href = "https://www.ingenieriaindustrialonline.com/gestion-de-calidad/gestion-y-control-de-la-calidad/" style = "text-decoration: none;" title = "Gestión & Control de Calidad">control de calidad</a>, inspección industrial, etc.) puesto que cuenta con elevada <a href = "http://www.teledet.com.uy/tutorial-imagenes-satelitales/satelites-resolucion-espacial.htm" style = "text-decoration: none;" title = "Resolución Espacial">resolución espacial</a> (precisión), velocidad (procesamiento), versatilidad y flexibilidad. El desarrollo del presente instructivo para sistemas de reconstrucción 3D fue realizado en C++.</p>
 
 ***
 
 <h2 align="center"> 2. Estructura General.</h2> <a name = "structure"></a>
 
-La implementación de sistemas de reconstrucción 3D por proyección de franjas sigue una estructura general, que puede tener ciertas variaciones dependiendo de la aplicación, y para efectos prácticos se dividirá en 5 etapas principales:
+<p align="justify">
+La implementación de sistemas de reconstrucción 3D por proyección de franjas sigue una estructura general, que puede tener ciertas variaciones dependiendo de la aplicación, y para efectos prácticos se dividirá en 5 etapas principales:</p>
 
-1. ***Configuración del montaje experimental.*** Se seleccionan lo
-s elementos de proyección (proyector) y adquisición (cámara) necesarios según los requerimientos metrológicos.
+<OL><LI><p align="justify"><em><strong>
+Configuración del montaje experimental.</strong></em> Se seleccionan los elementos de proyección (proyector) y adquisición (cámara) necesarios según los requerimientos metrológicos.</p>
 
-2. ***Calibración del sistema.*** Búsqueda del modelo matemático que describa el sistema de reconstrucción 3D para obtener la mayor precisión posible. 
+<LI><p align="justify"><em><strong>
+Calibración del sistema.</strong></em> Búsqueda del modelo matemático que describa el sistema de reconstrucción 3D para obtener la mayor precisión posible.</p>
 
-3. ***Proyección y captura de patrones de franjas.*** Se proyectan los patrones sinusoidales de franjas generados previamente sobre el objeto a medir y se capturan las imágenes.
+<LI><p align="justify"><em><strong>
+Proyección y captura de patrones de franjas.</strong></em> Se proyectan los patrones sinusoidales de franjas generados previamente sobre el objeto a medir y se capturan las imágenes.</p> 
 
-4. ***Algoritmos de extracción de fase y desenvolvimiento de fase.*** Se debe realizar debido a que la fase extraída presenta discontinuidades que impiden efectuar la reconstrucción.
+<LI><p align="justify"><em><strong>
+Algoritmos de extracción de fase y desenvolvimiento de fase.</strong></em> Se debe realizar debido a que la fase extraída presenta discontinuidades que impiden efectuar la reconstrucción.</p>
 
-5. ***Conversión de la fase continua a unidades métricas.*** Proceso final en el cual se obtiene la correspondiente coordenada Z desconocida para cada región analizada.
+<LI><p align="justify"><em><strong>
+Conversión de la fase continua a unidades métricas.</strong></em> Proceso final en el cual se obtiene la correspondiente coordenada Z desconocida para cada región analizada.</p></OL>
 
-Un diagrama con los bloques y la secuencia que se debe seguir para el desarrollo del sistema de reconstrucción 3D por proyección de franjas es el siguiente:
+<p align="justify">
+Un diagrama con los bloques y la secuencia que se debe seguir para el desarrollo del sistema de reconstrucción 3D por proyección de franjas es el siguiente:</p> 
 
 <p align="center"> <img src="https://imgur.com/ofcsuWK.png"> </p> 
 
@@ -42,27 +49,33 @@ Un diagrama con los bloques y la secuencia que se debe seguir para el desarrollo
 
 <h2 align="center">3. Fundamentación Teórica</h2> <a name = "theorical"></a>
 
-Todo sistema de reconstrucción 3D por proyección de franjas está compuesto por 3 etapas fundamentales: una etapa de proyección (generación de patrones de franjas), una etapa de observación (captación de imágenes de franjas) y una etapa de procesamiento (calibración del sistema y desenvolvimiento de fase). Una breve descripción de las etapas sería:
+<p align="justify">
+Todo sistema de reconstrucción 3D por proyección de franjas está compuesto por 3 etapas fundamentales: una etapa de proyección (generación de patrones de franjas), una etapa de observación (captación de imágenes de franjas) y una etapa de procesamiento (calibración del sistema y desenvolvimiento de fase). Una breve descripción de las etapas sería:</p>
 
-***A. Etapa de Proyección.*** Cuenta con un dispositivo capaz de proyectar patrones de franjas sinusoidales analógicos o digitales, considerando las bondades que ofrece cada uno, en el caso del proyector analógico permite una mayor resolución y simplicidad de hardware; mientras que, el proyector digital brinda la posibilidad de modificar los parámetros de los patrones de franjas proyectados para ajustarse a los requerimientos de la aplicación.
+<p align="justify"><strong><em>
+A. Etapa de Proyección.</em></strong> Cuenta con un dispositivo capaz de proyectar patrones de franjas sinusoidales analógicos o digitales, considerando las bondades que ofrece cada uno, en el caso del proyector analógico permite una mayor resolución y simplicidad de hardware; mientras que, el proyector digital brinda la posibilidad de modificar los parámetros de los patrones de franjas proyectados para ajustarse a los requerimientos de la aplicación.</p>
 
-***B. Etapa de Observación.*** El montaje de adquisición generalmente se compone a través de una cámara, por simplicidad, sin embargo, para aplicaciones específicas puede ser que requiera utilizarse dos elementos captores. 
+<p align="justify"><strong><em>
+B. Etapa de Observación.</em></strong> El montaje de adquisición generalmente se compone a través de una cámara, por simplicidad, sin embargo, para aplicaciones específicas puede ser que requiera utilizarse dos elementos captores.</p>
 
-***C. Etapa de Procesamiento.*** Está compuesto normalmente por un computador con acceso a software de codificación, a través del cual se desarrollan los algoritmos e interfaces para el control de las etapas previamente descritas, se considera la central de mando. 
+<p align="justify"><strong><em>
+C. Etapa de Procesamiento.</em></strong> Está compuesto normalmente por un computador con acceso a software de codificación, a través del cual se desarrollan los algoritmos e interfaces para el control de las etapas previamente descritas, se considera la central de mando.</p>
 
-El montaje experimental que implementa cualquier sistema de reconstrucción 3D por proyección de franjas es el siguiente:
+<p align="justify"> El montaje experimental que implementa cualquier sistema de reconstrucción 3D por proyección de franjas es el siguiente: </p>
 
 <p align = "center"> <img src = "https://imgur.com/kLruhaU.png"> </p>
 
 ### 3.1. Técnicas de Extracción de Fase. <a name = "phase_extraction"> </a>
 
-Al momento de proyectar los patrones de franjas sobre la superficie del objeto de estudio seleccionado para la reconstrucción tridimensional se generan curvaturas que se les conoce como la modulación de la fase introducida a través de la función sinusoidal descrita en la ecuación 4.1 (Zhang, 2016). Debido a que la información de profundidad requerida ha sido codificada, se hace necesario la implementación de algoritmos para la extracción de la fase envuelta, de modo que se pueda recuperar la coordenada Z desconocida.
+<p align = "justify">
+Al momento de proyectar los patrones de franjas sobre la superficie del objeto de estudio seleccionado para la reconstrucción tridimensional se generan curvaturas que se les conoce como la modulación de la fase introducida a través de la función sinusoidal descrita en la ecuación 4.1 (Zhang, 2016). Debido a que la información de profundidad requerida ha sido codificada, se hace necesario la implementación de algoritmos para la extracción de la fase envuelta, de modo que se pueda recuperar la coordenada Z desconocida.</p>
 
-En la literatura existen una variedad de algoritmos para la extracción de fase, sin embargo, aquí solo se describiran en detalle los 2 más implementados y generan mejores resultados: los métodos basados en la transformada de Fourier y el corrimiento de fase.
+<p align = "justify">
+En la literatura existen una variedad de algoritmos para la extracción de fase, sin embargo, aquí solo se describiran en detalle los 2 más implementados y generan mejores resultados: los métodos basados en la transformada de Fourier y el corrimiento de fase.</p>
 
 #### 3.1.1. Transformada de Fourier. <a name = "fourier_transform"> </a>
-
-Este tipo de técnica de extracción de fase utiliza el espectro de frecuencias. El algoritmo a desarrollar para obtener la fase del patrón de franjas proyectado es el siguiente:
+<p align = "justify">
+Este tipo de técnica de extracción de fase utiliza el espectro de frecuencias. El algoritmo a desarrollar para obtener la fase del patrón de franjas proyectado es el siguiente:</p>
 
 1. Aplicar la transformada de Fourier al patrón de franjas de interés.
 2. Implementar una etapa con filtros para el espectro de frecuencias.
@@ -77,11 +90,15 @@ A través de esta técnica se logra la extracción de la fase para un conjunto d
 
 Donde ![f_0](http://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20f_%7B0%7D) es la frecuencia inicial (conocido) y es igual para todos los N patrones de franjas proyectados; mientras que, ![a(x,y)](http://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20a%28x%2Cy%29) representa la intensidad constante, ![b(x,y)](http://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20b%28x%2Cy%29) corresponde al contraste de los patrones y ![phi(x,y)](http://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20%5Cvarphi%20%28x%2Cy%29) (x,y)es la fase introducida al objeto (atributos desconocidos).
 
+<p align = "justify">
 El desplazamiento de fase que se le debe aplicar a cada patrón de franjas se calcula como:
+</p>
 
 ![equation 3.2](http://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20%5Cpsi_%7Bk%7D%3D%5Cfrac%7B2%5Cpi%7D%7BN%7D%5Ccdot%28k-1%29%5Cqquad%5Cqquad%20%3B%20%5Cqquad%5Cqquad%20k%20%3D%201%2C2%2C3%2C...%2CN%20%5Cqquad%5Cqquad%5Cqquad%20%5Cleft%20%5C%7B%203.2%20%5Cright%20%5C%7D)
 
+<p align = "justify">
 Consideremos un caso particular en el cual se utilizan 3 imágenes de franjas para extraer la fase, implementando la ecuación 3.1, tomando a k = 1, 2, 3 se puede obtener lo siguiente:
+</p>
 
 ![equation 3.3](http://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20I_%7B1%7D%28x%2Cy%29%3Da%28x%2Cy%29&plus;b%28x%2Cy%29%5Ccdot%20%5Ccos%28%5Cphi%28x%2Cy%29-%5Cfrac%7B2%5Cpi%7D%7B3%7D%29%5Cqquad%5Cqquad%5Cqquad%5Cqquad%20%5Cleft%20%5C%7B%203.3%5Cright%20%5C%7D)
 
@@ -107,11 +124,15 @@ Donde ![K(x,y)](http://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20K%28x%2Cy%
 
 <h2 align="center">4. Generación de Patrones de Franjas</h2> <a name = "pattern_generation"></a>
 
+<p align = "justify">
 Los patrones de franjas sinusoidales pueden ser generados mediante la siguiente expresión matemática (Zhang, 2016):
+</p>
 
 ![equation 4.1](http://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20I%28u_%7Bp%7D%2Cv_%7Bp%7D%29%3D%5Cfrac%7B255%7D%7B2%7D&plus;%5Cfrac%7B255%7D%7B2%7D%5Ccdot%20%5Ccos%5Cleft%20%5C%7B%202%5Cpi%20f_%7B0%7D%20u_%7Bp%7D%20&plus;%20%5Cvarphi%20%5Cright%20%5C%7D%5Cqquad%5Cqquad%5Cqquad%5Cqquad%20%5Cleft%20%5C%7B%204.1%20%5Cright%20%5C%7D)
 
+<p align = "justify">
 De la anterior ecuación, vemos que es necesario establecer una serie de parámetros para la generación de patrones franjas sinusoidales, cuya notación y definición es la siguiente:
+</p>
 
 ![u_p,v_p](http://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20u_%7Bp%7D%2Cv_%7Bp%7D) son las coordenadas píxel del sistema de proyección, ![f_0](http://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20f_%7B0%7D) es la frecuencia inicial del patrón de franjas proyectado, y ![varphi](http://latex.codecogs.com/gif.latex?%5Cdpi%7B120%7D%20%5Cvarphi) corresponde al corrimiento de fase. La generación de patrones de franjas sinusoidales puede hacerse desde cualquier lenguaje de programación (Matlab, C++, Python) siempre y cuando se lleven a cabo los procedimientos adecuados de parametrización, cómputo y graficación de las imágenes de franjas resultantes. 
 
