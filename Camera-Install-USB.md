@@ -34,7 +34,7 @@
 
 #### 2.1.2. Objetivo de la cámara. <a name = "lens_camera"></a>
 
-<p align = "justify"> La cámara implementada por defecto no viene con objetivo incorporado, por lo que se debe adquirir por separado y acoplarse. Se acopló un objetivo desarrollado por Computar <a href = "https://computar.com/product/552/M0814-MP2" title = "M0814-MP2: Manual Iris: Megapixel Monofocal Lenses: Products: Computar">(M0814-MP2)<a/>, compatible con sensor ⅔”, distancia focal de 8 mm, campo de visión de 67.1°, apertura f1.4, y una montura de tipo C. </p>
+<p align = "justify"> La cámara implementada por defecto no viene con objetivo incorporado, por lo que se debe adquirir por separado y acoplarse. Se acopló un objetivo desarrollado por Computar <a href = "https://computar.com/product/552/M0814-MP2" title = "M0814-MP2: Manual Iris: Megapixel Monofocal Lenses: Products: Computar">(M0814-MP2)<a/>, compatible con sensor ⅔”, distancia focal de 8 mm, campo de visión de 67.1°, apertura f1.4, y montura de tipo C. </p>
 
 #### 2.1.3. Montaje para trípode. <a name = "tripod_mount"></a>
 
@@ -86,56 +86,57 @@
 
 <p align="center"> <img src="https://i.imgur.com/208Nh4g.png"> </p>
 
-<LI><p align = "justify"> Ahora se debe seleccionar el botón de Open Device se habilita una ventana en el área de adquisición para imágenes, donde puede optar por tomar una fotografía, o grabar una secuencia de frames (video); es una elección que queda a su preferencia y necesidad de acuerdo a los requerimientos que tenga. </p>
+<LI><p align = "justify"> Ahora se debe seleccionar el botón de Open Device se habilita una ventana en el área de adquisición para imágenes, donde puede optar por tomar una fotografía, o grabar una secuencia de frames (video); es una elección que queda a su preferencia y necesidad de acuerdo a los requerimientos que tenga. </p></OL>
 
 <p align="center"> <img src="https://imgur.com/vAZ8KHF.png"</p>
 
 ### 3.2. C++ (Visual Studio). <a name = "c++"></a>
 
-<p align="justify"> <em>Microsoft Visual Studio</em> es un entorno de desarrollo integrado (IDE) capaz de integrarse a sistemas operativos Windows, Linux y Mac OS. Es compatible con múltiples lenguajes de programación, tales como C++, C#, Visual Basic, Java, Python, Ruby, PHP, entre otros.</p>
+<em>Microsoft Visual Studio</em> es un entorno de desarrollo integrado (IDE) capaz de integrarse a sistemas operativos `Windows`, `Linux` y `Mac OS`. Es compatible con múltiples lenguajes de programación, tales como C++, C#, Visual Basic, Java, Python, Ruby, PHP, entre otros.
 
-*Visual C++* se encarga del desarrollo de aplicaciones creadas en C y C++ específicamente en Windows OS. Incluye una serie de bibliotecas, un compilador propio y una gama de herramientas, con la posibilidad de extenderse a través de las configuraciones apropiadas. 
+<p align = "justify"> <em>Visual C++</em> se encarga del desarrollo de aplicaciones creadas en C y C++ específicamente en Windows OS. Incluye una serie de bibliotecas, un compilador propio y una gama de herramientas, con la posibilidad de extenderse a través de las configuraciones apropiadas. </p>
 
 #### 3.2.1. Configuración inicial. <a name = "c++_config"></a>
 
-Implementar la sintaxis del lenguaje C++ en el IDE de Visual Studio requiere una serie de configuraciones previas de modo que se enlacen las nuevas librerías y paquetes de Pylon que permiten controlar las acciones a ejecutar por la cámara Basler USB. Las instrucciones que se deben seguir para la creación de una solución funcional son las siguientes:
+<p align = "justify"> Implementar la sintaxis del lenguaje C++ en el IDE de Visual Studio requiere una serie de configuraciones previas de modo que se enlacen las nuevas librerías y paquetes de Pylon que permiten controlar las acciones a ejecutar por la cámara Basler USB. Las instrucciones que se deben seguir para la creación de una solución funcional son las siguientes: </p>
 
-1. Inicialmente, se debe dirigir a la plataforma oficial web de [Microsoft Visual Studio][7] y seleccionar la etiqueta Descargar Visual Studio Community 2019, dependiendo del año será la versión disponible, así que el usuario tiene la libertad de elegir el de su preferencia. Para el desarrollo del proyecto descrito aquí se utilizó la versión 2017.
+<OL><LI><p align = "justify"> Inicialmente, se debe dirigir a la plataforma oficial web de <a href = "https://visualstudio.microsoft.com/es" title = "IDE de Visual Studio, editor de código, Azure DevOps y App Center - Visual Studio">Microsoft Visual Studio</a> y seleccionar la etiqueta <em>Descargar Visual Studio Community 2019</em>, dependiendo del año será la versión disponible, así que el usuario tiene la libertad de elegir el de su preferencia. Para el desarrollo del proyecto descrito aquí se utilizó la versión 2017. </p>
 
-2. Una vez se ha descargado, se debe hacer doble click sobre el archivo ejecutable (abrir como administrador), donde empezará a cargar una barra de proceso verde, que al finalizar pide autorización para ingresar al asistente *Visual Studio Installer*, diríjase a la pestaña de disponibles y escoja la versión definitiva (en la imagen de abajo se puede ver que la versión 2019 no está disponible por restricciones del sistema operativo, por lo que se escoge la 2017.)
+<LI><p align = "justify"> Una vez se ha descargado, se debe hacer doble click sobre el archivo ejecutable (abrir como administrador), donde empezará a cargar una barra de proceso verde, que al finalizar pide autorización para ingresar al asistente <em>Visual Studio Installer</em>, diríjase a la pestaña de disponibles y escoja la versión definitiva (en la imagen de abajo se puede ver que la versión 2019 no está disponible por restricciones del sistema operativo, por lo que se escoge la 2017.) </p>
 
 <p align="center"> <img src="https://i.imgur.com/plMR3QB.png" class = "img-responsive" height = "358" width = "570" </p> 
 
-3. Luego de presionar el botón de iniciar, se visualiza la página de inicio, en donde se dirige a la pestaña de *Nuevo*, y se selecciona la opción de *Proyecto (Ctrl + Shift + N)* para configurar nuestra primera solución, así:
+<LI><p align = "justify"> Luego de presionar el botón de iniciar, se visualiza la página de inicio, en donde se dirige a la pestaña de <em>Nuevo</em>, y se selecciona la opción de <em>Proyecto (Ctrl + Shift + N)</em> para configurar nuestra primera solución, así: </p>
 
 <p align="center"> <img src="https://i.imgur.com/GgxryVO.png" class = "img-responsive" height = "332" width = "633"> </p> 
 
-4. Al seleccionar un nuevo proyecto, una nueva ventana desplegable aparecerá, en ella se debe establecer etiquetas como el nombre de la solución, el tipo de aplicación, y la ubicación dentro del ordenador. La casilla para la creación del nuevo directorio se marca para evitar desorden a la hora de insertar los nuevos ficheros en la carpeta de destino, y es importante recordar que debe estar posicionado sobre la pestaña de Visual C++.
+<LI><p align = "justify"> Al seleccionar un nuevo proyecto, una nueva ventana desplegable aparecerá, en ella se debe establecer etiquetas como el nombre de la solución, el tipo de aplicación, y la ubicación dentro del ordenador. La casilla para la creación del nuevo directorio se marca para evitar desorden a la hora de insertar los nuevos ficheros en la carpeta de destino, y es importante recordar que debe estar posicionado sobre la pestaña de Visual C++. </p>
 
 <p align="center"> <img src="https://i.imgur.com/PlcP8um.png" class = "img-responsive" height = "414" width = "677"> </p>
 
-5. Después de pulsar el botón *Aceptar*, el programa se encarga de generar una nueva solución para un proyecto vacío, dentro de la cuál no habrá archivos añadidos, por lo que se procederá a crear un fichero *“main.cpp (Ctrl + Shift + A)”*, dónde se asignará el método principal, posteriormente, seleccionará la pestaña *Proyecto* en la cinta de herramientas, y dirigirse hasta *Propiedades* y hacer click.
+<LI><p align = "justify"> Después de pulsar el botón <em>Aceptar</em>, el programa se encarga de generar una nueva solución para un proyecto vacío, dentro de la cuál no habrá archivos añadidos, por lo que se procederá a crear un fichero <em>main.cpp (Ctrl + Shift + A)</em>, dónde se asignará el método principal, posteriormente, seleccionará la pestaña <em>Proyecto</em> en la cinta de herramientas, y dirigirse hasta <em>Propiedades</em> y hacer click. </p>
 
 <p align="center"> <img src="https://i.imgur.com/y8EREtW.png" class = "img-responsive" height = "339" width = "778"> </p>
 
-6. Al salir el menú desplegable con las propiedades del proyecto, se deben seguir las instrucciones establecidas por la guía de programación de Pylon, que sirven para compilar correctamente una aplicación de 32 bits, aunque a través de modificaciones avanzadas puede variarse la configuración predeterminada. 
+<LI><p align = "justify"> Al salir el menú desplegable con las propiedades del proyecto, se deben seguir las instrucciones establecidas por la guía de programación de Pylon, que sirven para compilar correctamente una aplicación de 32 bits, aunque a través de modificaciones avanzadas puede variarse la configuración predeterminada. </p></OL>
 
-a) Para configurar proyectos de lanzamiento (release) y depuración (debug) agregue los siguientes directorios de inclusión: (Propiedades de configuración → C++ → General → Directorios de inclusión adicionales). Edite el recuadro y coloque: ***$(PYLON_DEV_DIR)\include***;
+<UL><LI><p align = "justify"> a) Para configurar proyectos de lanzamiento (release) y depuración (debug) agregue los siguientes directorios de inclusión: (Propiedades de configuración → C++ → General → Directorios de inclusión adicionales). Edite el recuadro y coloque: <strong><em>$(PYLON_DEV_DIR)\include;</em></strong></p>
 
-b) Agregue los siguientes directorios de bibliotecas para los proyectos de lanzamiento y depuración: (Propiedades de configuración → Vinculador → General → Directorios de bibliotecas adicionales). Edite el recuadro y coloque: ***$(PYLON_DEV_DIR)\lib\Win32;***
+<LI><p align = "justify"> b) Agregue los siguientes directorios de bibliotecas para los proyectos de lanzamiento y depuración: (Propiedades de configuración → Vinculador → General → Directorios de bibliotecas adicionales). Edite el recuadro y coloque: <strong><em>$(PYLON_DEV_DIR)\lib\Win32;</em></strong></p>
 
-> *PYLON_DEV_DIR* es un comando que almacena la ruta de instalación del modo desarrollador de Pylon (Pylon Development).
+> `PYLON_DEV_DIR` es un comando que almacena la ruta de instalación del modo desarrollador de Pylon (Pylon Development).
 
-c) Habilite la información del tipo en tiempo de ejecución para configurar proyectos de lanzamiento y depuración: (Propiedades de configuración → Idioma → Habilitar información de tipo en tiempo de ejecución). Despliegue la lista y seleccione la opción: ***SI(/GR)***.
+<LI><p align = "justify"> c) Habilite la información del tipo en tiempo de ejecución para configurar proyectos de lanzamiento y depuración: (Propiedades de configuración → Idioma → Habilitar información de tipo en tiempo de ejecución). Despliegue la lista y seleccione la opción: <strong><em>SI(/GR).</em></strong></p>
 
-d) Habilite las excepciones de C++ para proyectos de lanzamiento y depuración: (Propiedades de configuración → C++ → Generación de código → Habilitar excepciones de C++). Por defecto el parámetro está configurado: ***SI(/EHsc)***.
+<LI><p align = "justify"> d) Habilite las excepciones de C++ para proyectos de lanzamiento y depuración: (Propiedades de configuración → C++ → Generación de código → Habilitar excepciones de C++). Por defecto el parámetro está configurado: <strong><em>SI(/EHsc).</em></strong></p></UL>
 
 > Debe realizar estos procedimientos para todas las configuraciones y plataformas.
 
-7. Después de aplicar y aceptar todos los cambios realizados, se procede a comprobar la existencia de las librerías dentro del entorno de la solución diseñada, a través de la directiva de preprocesador C++ *“#include”* y escribir *“pylon”* dentro de paréntesis angulares. El IDE nos brindará una lista desplegable con los métodos disponibles.
+<p align = "justify"> Después de aplicar y aceptar todos los cambios realizados, se procede a comprobar la existencia de las librerías dentro del entorno de la solución diseñada, a través de la directiva de preprocesador C++ <em>#include</em> y escribir <em>pylon</em> dentro de paréntesis angulares. El IDE nos brindará una lista desplegable con los métodos disponibles. </p>
 
 ### 3.3. MATLAB. <a name = "matlab"></a>
-Matlab es un entorno de desarrollo numérico que permite la programación a través de un lenguaje propio, el cual permite desarrollar aplicaciones de adquisición y procesamiento de imágenes. A continuación se detallan las configuraciones iniciales y la instalación de los paquetes requeridos para utilizar la cámara USB 3.0.
+
+<p align = "justify"> MATLAB es un entorno de desarrollo numérico que permite la programación a través de un lenguaje propio, el cual permite desarrollar aplicaciones de adquisición y procesamiento de imágenes. A continuación se detallan las configuraciones iniciales y la instalación de los paquetes requeridos para utilizar la cámara USB 3.0. </p>
 
 1. Abra Matlab y diríjase a la sección de Home, luego seleccione “Get Add-Ons”.
 <p align="center"> <img src="https://imgur.com/d7wReTW.png"> </p>
