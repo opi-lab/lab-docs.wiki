@@ -1,4 +1,4 @@
-# Guía de Instalación - Cámara USB 3.0
+<h1 align = "center"> Guía de Instalación - Cámara USB 3.0 </h1>
 
 **[1. Introducción.](#introduction)**
 <br/>**[2. Configuración de la Cámara.](#setting)**
@@ -16,11 +16,11 @@
 <br/>&nbsp;&nbsp;&nbsp;[3.3. MATLAB.](#matlab)
 <br/>&nbsp;&nbsp;&nbsp;[3.4. LabVIEW.](#labview)
 
-## 1. Introducción. <a name = "introduction"></a>
+<h2 align = "center"> 1. Introducción. </h2> <a name = "introduction"></a>
 
-En la siguiente guía se explica de manera detallada la configuración inicial para una cámara USB 3.0 Vision. Se incluye una explicación del montaje mecánico, las conexiones eléctricas, y software de adquisición en Pylon Viewer, Visual Studio C++, MATLAB, LabVIEW.
+<p align = "justify"> En la siguiente guía se explica de manera detallada la configuración inicial para una cámara USB 3.0 Vision. Se incluye una explicación del montaje mecánico, las conexiones eléctricas, y software de adquisición en Pylon Viewer, Visual Studio C++, MATLAB, LabVIEW. </p>
 
-## 2. Configuración de la Cámara. <a name = "setting"></a>
+<h2 align = "center"> 2. Configuración de la Cámara. </h2> <a name = "setting"></a>
 
 <p align="center"> <img src="https://imgur.com/BJkqJGX.png"> </p>
 
@@ -30,73 +30,73 @@ En la siguiente guía se explica de manera detallada la configuración inicial p
 ### 2.1. Partes y Características. <a name = "parts_features"></a>
 
 #### 2.1.1. Cuerpo de la cámara. <a name = "body_camera"></a>
-
-La cámara utilizada para el desarrollo de la presente guía es la Basler [acA1300-200um][1], integrada con un sensor CMOS PYTHON 1300, con una resolución de 1280x1024 px, que entrega 203 fps (frames per second) y es monocromática. Esta cámara cuenta con estándar de interfaz USB 3.0, por lo que requiere una conexión tipo USB. 
+<p align = "justify"> La cámara utilizada para el desarrollo de la presente guía es la Basler <a href = "https://www.baslerweb.com/en/products/cameras/area-scan-cameras/ace/aca1300-200um/" title = "Basler ace acA1300-200um | Area Scan Cameras">acA1300-200um<a/>, integrada con un sensor CMOS PYTHON 1300, con una resolución de 1280x1024 px, que entrega 203 fps (frames per second) y es monocromática. Esta cámara cuenta con estándar de interfaz USB 3.0, por lo que requiere una conexión tipo USB. </p>
 
 #### 2.1.2. Objetivo de la cámara. <a name = "lens_camera"></a>
 
-La cámara implementada por defecto no viene con objetivo incorporado, por lo que se debe adquirir por separado y acoplarse. Se acopló un objetivo desarrollado por Computar [(M0814-MP2)][2], compatible con sensor ⅔”, distancia focal de 8 mm, campo de visión de 67.1°, apertura f1.4, y una montura de tipo C. 
+<p align = "justify"> La cámara implementada por defecto no viene con objetivo incorporado, por lo que se debe adquirir por separado y acoplarse. Se acopló un objetivo desarrollado por Computar <a href = "https://computar.com/product/552/M0814-MP2" title = "M0814-MP2: Manual Iris: Megapixel Monofocal Lenses: Products: Computar">(M0814-MP2)<a/>, compatible con sensor ⅔”, distancia focal de 8 mm, campo de visión de 67.1°, apertura f1.4, y una montura de tipo C. </p>
 
 #### 2.1.3. Montaje para trípode. <a name = "tripod_mount"></a>
 
-La placa adaptadora [Tripod Mount ace][3] viene incorporada con 4 tornillos que permite fijar la cámara Basler a un trípode o a una superficie. Este accesorio se adquiere por separado.
+<p align = "justify"> La placa adaptadora <a href = "https://www.baslerweb.com/en/products/vision-components/additional-accessories/tripod-mount-ace/" title = "Tripod Mount Ace - Camera Mount Adapter">Tripod Mount Ace<a/> viene incorporada con 4 tornillos que permite fijar la cámara Basler a un trípode o a una superficie. Este accesorio se adquiere por separado. </p>
 
 ### 2.2. Montaje Mecánico. <a name = "mechanical_assembly"></a>
 
-Al momento de colocar cualquier cámara en el sistema de visión armado, se deben apretar los tornillos en un determinado orden, y así garantizar la alineación óptima del dispositivo. El orden de ejecución depende del tipo de tornillos (M2 o M3) empleados en el esquema.
+<p align = "justify"> Al momento de colocar cualquier cámara en el sistema de visión armado, se deben apretar los tornillos en un determinado orden, y así garantizar la alineación óptima del dispositivo. El orden de ejecución depende del tipo de tornillos (M2 o M3) empleados en el esquema. </p>
 
-El diseño de la base de la cámara está compuesto por 4 tornillos M2 y 3 tornillos M3 (ver figura debajo), que pueden ser seleccionados (solamente una clase de tornillo) para adherir el dispositivo a uno de los soportes estándar, en éste caso al Tripod Mount ace descrito previamente. [El esquema de dimensiones y clasificación de tornillos][4]  es el siguiente:
+<p align = "justify"> El diseño de la base de la cámara está compuesto por 4 tornillos M2 y 3 tornillos M3 (ver figura debajo), que pueden ser seleccionados (solamente una clase de tornillo) para adherir el dispositivo a uno de los soportes estándar, en éste caso al Tripod Mount ace descrito previamente. El <a href = "https://www.baslerweb.com/en/sales-support/downloads/document-downloads/basler-ace-usb3-c-mount-cad-technical-drawing/" title = "Basler ace USB3, C-Mount - CAD / Technical Drawing | Basler">esquema de dimensiones y clasificación de tornillos</a> es el siguiente: </p>
 
 <p align="center"> <img src="https://imgur.com/GEiumZh.png"> </p> 
 
-Es posible si los requerimientos del usuario lo exigen, diseñar un soporte personalizado que se adapte a las condiciones descritas en la figura superior, contemplando la idea de que el modelo que se obtendrá debe ser similar al mostrado a continuación:
+<p align = "justify"> Es posible si los requerimientos del usuario lo exigen, diseñar un soporte personalizado que se adapte a las condiciones descritas en la figura superior, contemplando la idea de que el modelo que se obtendrá debe ser similar al mostrado a continuación: </p>
 
 <p align="center"> <img src="https://imgur.com/obbaRwi.png" class = "img-responsive" height = "320" width = "600" alt = ""> </p> 
 
 ### 2.3. Conexiones Eléctricas. <a name = "electrical_connections"></a>
 
-La tecnología implementada corresponde a USB3 Vision, por lo que el suministro de corriente y voltaje se hace a través de un cable USB. Pero, la entrada de alimentación de la cámara no es la entrada convencional, por lo que será requerido utilizar un cable especial. 
+<p align = "justify"> La tecnología implementada corresponde a USB3 Vision, por lo que el suministro de corriente y voltaje se hace a través de un cable USB. Pero, la entrada de alimentación de la cámara no es la entrada convencional, por lo que será requerido utilizar un cable especial. </p>
 
-El cable de alimentación utilizado es el Cable [USB 3.0, Micro B][5]. Se denomina así por el tipo de conectores que maneja, el primero se trata del conector USB 3.0 en el lado del PC que brinda una mayor velocidad de procesamiento, mientras que, el segundo corresponde a un conector Micro B con tornillos de bloqueo en el lado de la cámara.
+<p align = "justify"> El cable de alimentación utilizado es el <a href = "https://www.baslerweb.com/en/products/vision-components/cable/cable-usb-3-0-micro-b-screw-lock-a-3-m/" title = "Cable USB 3.0, Micro B screw lock/A, 3 m - Data Cable">Cable USB 3.0, Micro B</a>. Se denomina así por el tipo de conectores que maneja, el primero se trata del conector USB 3.0 en el lado del PC que brinda una mayor velocidad de procesamiento, mientras que, el segundo corresponde a un conector Micro B con tornillos de bloqueo en el lado de la cámara. </p>
 
-Hay conectores localizados en la paste posterior de la carcasa, aparte del puerto *Micro B*, se ubica un conector de *6 pines* para acceder a las líneas de entrada y salida a la cámara, y en medio, un *indicador LED* de color verde que se activa cuando el dispositivo se enciende. 
+<p align = "justify"> Hay conectores localizados en la paste posterior de la carcasa, aparte del puerto *Micro B*, se ubica un conector de *6 pines* para acceder a las líneas de entrada y salida a la cámara, y en medio, un *indicador LED* de color verde que se activa cuando el dispositivo se enciende. </p> 
 
 <p align="center"> <img src="https://imgur.com/mrdz8Aq.png"> </p> 
 
-El proceso de adquisición de imágenes controlado por el usuario solo requiere energizar a través de la conexión al computador. No obstante, si se desea sincronizar el disparo con un trigger externo, como sería el caso de un proyector u otra cámara, es necesario transmitir la señal de activación por el pin trigger-in y el pin tierra (GND) ubicados en la zona posterior.
+<p align = "justify"> El proceso de adquisición de imágenes controlado por el usuario solo requiere energizar a través de la conexión al computador. No obstante, si se desea sincronizar el disparo con un trigger externo, como sería el caso de un proyector u otra cámara, es necesario transmitir la señal de activación por el pin trigger-in y el pin tierra (GND) ubicados en la zona posterior. </p>
 
-Un esquema con las conexiones eléctricas descritas previamente (sincronización de señal de activación) para la cámara USB 3.0 es el siguiente:
+<p align = "justify"> Un esquema con las conexiones eléctricas descritas previamente (sincronización de señal de activación) para la cámara USB 3.0 es el siguiente: </p>
 
 <p align="center"> <img src="https://imgur.com/yzgrbAH.png" class = "img-responsive" height = "180" width = "600" alt = ""> </p> 
 
 ## 3. Software de Adquisición. <a name = "acquisition"></a>
 
-En este apartado de la guía se explica de manera detallada las configuraciones iniciales para la adquisición utilizando la cámara GigE, en los entornos de desarrollo de Pylon Viewer, Visual Studio C++, MATLAB, y LabVIEW.
-> Este apartado de la guía fue diseñado utilizando un sistema operativo Windows.
+<p align = "justify"> En este apartado de la guía se explica de manera detallada las configuraciones iniciales para la adquisición utilizando la cámara GigE, en los entornos de desarrollo de Pylon Viewer, Visual Studio C++, MATLAB, y LabVIEW. </p>
+
+> Este apartado de la guía fue diseñado utilizando un sistema operativo `Windows`.
 
 ### 3.1. Pylon Viewer. <a name = "pylon"></a>
 
-*Pylon Viewer* es una plataforma compuesta por un SDK y un conjunto de controladores y herramientas que permiten la utilización de las cámaras Basler (GigE o USB). [Pylon Viewer][6] se puede descargar de manera gratuita en la página de Basler. Es importante instalarlo en modo desarrollador y seleccionar la interfaz USB.
+<p align = "justify"> <em>Pylon Viewer</em> es una plataforma compuesta por un SDK y un conjunto de controladores y herramientas que permiten la utilización de las cámaras Basler (GigE o USB). <a href = "https://www.baslerweb.com/en/products/software/pylon-windows/" title = "Pylon Viewer For Windows | Basler">Pylon Viewer</a> se puede descargar de manera gratuita en la página de Basler. Es importante instalarlo en modo desarrollador y seleccionar la interfaz USB.
 
-#### 3.2.1. Configuración inicial. <a name = "pylon_config"></a>
+#### 3.1.1. Configuración inicial. <a name = "pylon_config"></a>
 
-La tecnología USB 3.0 debido a su sencillez de conexión no requiere de ajustes previos, por lo que solamente se necesita asegurarse de contar con puertos USB  3.0 de alta velocidad, para tener una mejor experiencia a la hora de la transmisión de datos desde la cámara. Las instrucciones que se deben seguir para la prueba en Pylon Viewer se listan a continuación:
+<p align = "justify"> La tecnología USB 3.0 debido a su sencillez de conexión no requiere de ajustes previos, por lo que solamente se necesita asegurarse de contar con puertos USB  3.0 de alta velocidad, para tener una mejor experiencia a la hora de la transmisión de datos desde la cámara. Las instrucciones que se deben seguir para la prueba en Pylon Viewer se listan a continuación: </p>
 
-1. Conecte la cámara al computador tal como se indica en el apartado de conexiones eléctricas. Luego, verifique a través del panel de dispositivos que aparezca en la sección de USB el ID de la cámara, tal como se observa a continuación:
+<OL><LI><p align = "justify"> Conecte la cámara al computador tal como se indica en el apartado de conexiones eléctricas. Luego, verifique a través del panel de dispositivos que aparezca en la sección de USB el ID de la cámara, tal como se observa a continuación: </p>
 
 <p align="center"> <img src="https://i.imgur.com/208Nh4g.png"> </p>
 
-2. Ahora se debe seleccionar el botón de Open Device se habilita una ventana en el área de adquisición para imágenes, donde puede optar por tomar una fotografía, o grabar una secuencia de frames (video); es una elección que queda a su preferencia y necesidad de acuerdo a los requerimientos que tenga.
+<LI><p align = "justify"> Ahora se debe seleccionar el botón de Open Device se habilita una ventana en el área de adquisición para imágenes, donde puede optar por tomar una fotografía, o grabar una secuencia de frames (video); es una elección que queda a su preferencia y necesidad de acuerdo a los requerimientos que tenga. </p>
 
 <p align="center"> <img src="https://imgur.com/vAZ8KHF.png"</p>
 
-### 3.3. C++ (Visual Studio). <a name = "c++"></a>
+### 3.2. C++ (Visual Studio). <a name = "c++"></a>
 
-*Microsoft Visual Studio* es un entorno de desarrollo integrado (IDE) capaz de integrarse a sistemas operativos Windows, Linux y Mac OS. Es compatible con múltiples lenguajes de programación, tales como C++, C#, Visual Basic, Java, Python, Ruby, PHP, entre otros.
+<p align="justify"> <em>Microsoft Visual Studio</em> es un entorno de desarrollo integrado (IDE) capaz de integrarse a sistemas operativos Windows, Linux y Mac OS. Es compatible con múltiples lenguajes de programación, tales como C++, C#, Visual Basic, Java, Python, Ruby, PHP, entre otros.</p>
 
 *Visual C++* se encarga del desarrollo de aplicaciones creadas en C y C++ específicamente en Windows OS. Incluye una serie de bibliotecas, un compilador propio y una gama de herramientas, con la posibilidad de extenderse a través de las configuraciones apropiadas. 
 
-#### 3.3.1. Configuración inicial. <a name = "c++_config"></a>
+#### 3.2.1. Configuración inicial. <a name = "c++_config"></a>
 
 Implementar la sintaxis del lenguaje C++ en el IDE de Visual Studio requiere una serie de configuraciones previas de modo que se enlacen las nuevas librerías y paquetes de Pylon que permiten controlar las acciones a ejecutar por la cámara Basler USB. Las instrucciones que se deben seguir para la creación de una solución funcional son las siguientes:
 
@@ -134,7 +134,7 @@ d) Habilite las excepciones de C++ para proyectos de lanzamiento y depuración: 
 
 7. Después de aplicar y aceptar todos los cambios realizados, se procede a comprobar la existencia de las librerías dentro del entorno de la solución diseñada, a través de la directiva de preprocesador C++ *“#include”* y escribir *“pylon”* dentro de paréntesis angulares. El IDE nos brindará una lista desplegable con los métodos disponibles.
 
-### 3.4. MATLAB. <a name = "matlab"></a>
+### 3.3. MATLAB. <a name = "matlab"></a>
 Matlab es un entorno de desarrollo numérico que permite la programación a través de un lenguaje propio, el cual permite desarrollar aplicaciones de adquisición y procesamiento de imágenes. A continuación se detallan las configuraciones iniciales y la instalación de los paquetes requeridos para utilizar la cámara USB 3.0.
 
 1. Abra Matlab y diríjase a la sección de Home, luego seleccione “Get Add-Ons”.
@@ -155,7 +155,7 @@ Matlab es un entorno de desarrollo numérico que permite la programación a trav
 
 6. Al presionar Start Acquisition, se tomará una foto como la señalada previamente, con la posibilidad de transferirla a otro entorno presionando el botón de Export Data.
 
-### 3.5. LabVIEW. <a name = "labview"></a>
+### 3.4. LabVIEW. <a name = "labview"></a>
 
 LabVIEW es una plataforma o entorno que permite realizar programación gráfica a través de bloques, y diseñar interfaces gráficas para el usuario de manera sencilla. Además, permite desarrollar software con aplicaciones en visión artificial a través del módulo “Vision Development”. A continuación se detallan las configuraciones para utilizar la cámara USB con LabVIEW:
 
@@ -187,7 +187,7 @@ LabVIEW es una plataforma o entorno que permite realizar programación gráfica 
 
 [2]: https://computar.com/product/552/M0814-MP2 "M0814-MP2: Manual Iris: Megapixel Monofocal Lenses: Products: Computar"
 
-[3]: https://www.baslerweb.com/en/products/vision-components/additional-accessories/tripod-mount-ace/ "Tripod Mount ace - Camera Mount Adapter"
+[3]: https://www.baslerweb.com/en/products/vision-components/additional-accessories/tripod-mount-ace/ "Tripod Mount Ace - Camera Mount Adapter"
 
 [4]: https://www.baslerweb.com/en/sales-support/downloads/document-downloads/basler-ace-usb3-c-mount-cad-technical-drawing/ "Basler ace USB3, C-Mount - CAD / Technical Drawing | Basler"
 
