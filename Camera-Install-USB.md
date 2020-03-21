@@ -138,49 +138,51 @@
 
 <p align = "justify"> MATLAB es un entorno de desarrollo numérico que permite la programación a través de un lenguaje propio, el cual permite desarrollar aplicaciones de adquisición y procesamiento de imágenes. A continuación se detallan las configuraciones iniciales y la instalación de los paquetes requeridos para utilizar la cámara USB 3.0. </p>
 
-1. Abra Matlab y diríjase a la sección de Home, luego seleccione “Get Add-Ons”.
+<OL><LI><p align = "justify"> Abra MATLAB y diríjase a la sección de Home, luego seleccione “Get Add-Ons”. </p>
+
 <p align="center"> <img src="https://imgur.com/d7wReTW.png"> </p>
 
-2. En la ventana de Add-Ons Explorer busque el toolbox de adquisición con hardware USB 3.0 Vision (Image Acquisition Toolbox Support Package for GenICam Interface), luego haga clic en descargar e instalar.
+<LI><p align = "justify"> En la ventana de Add-Ons Explorer busque el toolbox de adquisición con hardware USB 3.0 Vision <em>(Image Acquisition Toolbox Support Package for GenICam Interface)</em>, luego haga clic en descargar e instalar. </p>
+
 <p align="center"> <img src="https://imgur.com/qyQI1J6.png"> </p>
 
-3. En la ventana de comandos de Matlab escriba el comando *imaqtool*, para abrir la herramienta de adquisición de imágenes.
+<LI><p align = "justify"> En la ventana de comandos de MATLAB escriba el comando <em>imaqtool</em>, para abrir la herramienta de adquisición de imágenes. </p>
 
-4. En la herramienta de adquisición de imágenes, seleccione la cámara USB 3.0 y elija un formato de adquisición.
+<LI><p align = "justify"> En la herramienta de adquisición de imágenes, seleccione la cámara USB 3.0 y elija un formato de adquisición. </p>
 
 <p align="center"> <img src="https://imgur.com/hQLHFh2.png"> </p>
 
-5. Seleccione el formato por defecto (Mono8), y en el panel de Preview presione “Start Preview” para visualizar la imagen de la cámara, y en el panel de Acquire presione “Start Acquisition” para adquirir una imagen.
+<LI><p align = "justify"> Seleccione el formato por defecto (Mono8), y en el panel de Preview presione <em>Start Preview</em> para visualizar la imagen de la cámara, y en el panel de Acquire presione <em>Start Acquisition</em> para adquirir una imagen. </p>
 
 <p align="center"> <img src="https://imgur.com/diDfRWd.png"> </p>
 
-6. Al presionar Start Acquisition, se tomará una foto como la señalada previamente, con la posibilidad de transferirla a otro entorno presionando el botón de Export Data.
+<LI><p align = "justify"> Al presionar Start Acquisition, se tomará una foto como la señalada previamente, con la posibilidad de transferirla a otro entorno presionando el botón de <em>Export Data</em>. </p></OL>
 
 ### 3.4. LabVIEW. <a name = "labview"></a>
 
-LabVIEW es una plataforma o entorno que permite realizar programación gráfica a través de bloques, y diseñar interfaces gráficas para el usuario de manera sencilla. Además, permite desarrollar software con aplicaciones en visión artificial a través del módulo “Vision Development”. A continuación se detallan las configuraciones para utilizar la cámara USB con LabVIEW:
+<p align = "justify"> LabVIEW es una plataforma o entorno que permite realizar programación gráfica a través de bloques, y diseñar interfaces gráficas para el usuario de manera sencilla. Además, permite desarrollar software con aplicaciones en visión artificial a través del módulo <em>Vision Development</em>. A continuación se detallan las configuraciones para utilizar la cámara USB con LabVIEW: </p>
 
-1. Con previa instalación de los módulos de *Vision Development* & *Vision Acquisition*, se debe dirigir hacia el ejecutable de LabVIEW que haya instalado y abrirlo. Ahora, seleccione un nuevo proyecto VI, utilice el acceso directo desde el teclado *Ctrl + T* para separar el *Block Diagram* & el *Front Panel* y brindarle un mejor aspecto visual. Haga click derecho en cualquier parte del Block Diagram y siga las instrucciones en la imagen debajo:
+<OL><LI><p align = "justify"> Con previa instalación de los módulos de <em>Vision Development</em> & <em>Vision Acquisition</em>, se debe dirigir hacia el ejecutable de LabVIEW que haya instalado y abrirlo. Ahora, seleccione un nuevo proyecto VI, utilice el acceso directo desde el teclado <em>Ctrl + T</em> para separar el <em>Block Diagram</em> & el <em>Front Panel</em> y brindarle un mejor aspecto visual. Haga click derecho en cualquier parte del Block Diagram y siga las instrucciones en la imagen debajo: </p>
 
 <p align="center"> <img src="https://i.imgur.com/9iopooJ.png"> </p>
 
-2. Seleccione el bloque de *Vision Assistant* y haga doble click sobre ella para abrirla y acceder a una ventana emergente donde se puede visualizar el asistente, ahora, en la esquina superior derecha modifique la selección de *Process Images* hacia *Acquire Images*, tal y como se muestra a continuación:
+<LI><p align = "justify"> Seleccione el bloque de <em>Vision Assistant</em> y haga doble click sobre ella para abrirla y acceder a una ventana emergente donde se puede visualizar el asistente, ahora, en la esquina superior derecha modifique la selección de <em>Process Images</em> hacia <em>Acquire Images</em>, tal y como se muestra a continuación: </p>
 
 <p align="center"> <img src="https://i.imgur.com/quP58xJ.png"> </p>
 
-3. Se desplegará en la parte inferior izquierda un pequeño panel con 4 opciones disponibles dependiendo de las condiciones de adquisición que requiera, para el caso de la cámara GigE o USB se escoge la opción señalada a continuación:
+<LI><p align = "justify"> Se desplegará en la parte inferior izquierda un pequeño panel con 4 opciones disponibles dependiendo de las condiciones de adquisición que requiera, para el caso de la cámara GigE o USB se escoge la opción señalada a continuación </p>
 
 <p align="center"> <img src="https://i.imgur.com/o5t404g.png"> </p>
 
-4. Se le abrirá un nuevo panel que contiene 2 pestañas *Main* & *Attributes*, en la primera le apareceran los dispositivos de adquisición conectados y disponibles. Seleccionará la referencia para la cámara USB3 Vision utilizada como se observa en la imagen:
+<LI><p align = "justify"> Se le abrirá un nuevo panel que contiene 2 pestañas <em>Main</em> & <em>Attributes</em>, en la primera le apareceran los dispositivos de adquisición conectados y disponibles. Seleccionará la referencia para la cámara USB3 Vision utilizada como se observa en la imagen: </p>
 
 <p align="center"> <img src="https://i.imgur.com/Y0XheHJ.png"> </p>
 
-5. Se podría empezar ahora la adquisición, sin embargo, para mayor eficacia a la hora de adquirir nuestras imágenes es posible ingresar a la segunda etiqueta nombrada por *CameraAtrributes*, desplegar ahora la pestaña de *AcquisitionControl*, diríjase a el parámetro llamado *ExposureTime* y modificar su valor para permitir una mayor entrada de luz hacia la cámara por medio de la apertura del obturador (ajustar de acuerdo a las condiciones luminosas del sitio), tal y como se observa en la imagen:
+<LI><p align = "justify"> Se podría empezar ahora la adquisición, sin embargo, para mayor eficacia a la hora de adquirir nuestras imágenes es posible ingresar a la segunda etiqueta nombrada por <em>CameraAtrributes</em>, desplegar ahora la pestaña de <em>AcquisitionControl</em>, diríjase a el parámetro llamado <em>ExposureTime</em> y modificar su valor para permitir una mayor entrada de luz hacia la cámara por medio de la apertura del obturador (ajustar de acuerdo a las condiciones luminosas del sitio), tal y como se observa en la imagen: </p>
 
 <p align="center"> <img src="https://i.imgur.com/vVIfr7x.png"> </p>
 
-6. Coloque cualquier objeto debajo de la cámara y presione el boton de *Acquire Continuos Image* para visualizar los fotogramas en tiempo real, o directamente tomar una sola foto a través del boton ubicado a su izquierda. El resultado de una prueba desarrollada se puede ver en la imagen superior.
+<LI><p align = "justify"> Coloque cualquier objeto debajo de la cámara y presione el boton de <em>Acquire Continuos Image</em> para visualizar los fotogramas en tiempo real, o directamente tomar una sola foto a través del boton ubicado a su izquierda. El resultado de una prueba desarrollada se puede ver en la imagen superior. </p></OL>
 
 <!--- REFERENCIAS BIBLIOGRÁFICAS & WEBGRÁFICAS (PRODUCTOS, DEFINICIONES, ETC). -->
 
