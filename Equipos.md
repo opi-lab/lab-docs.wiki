@@ -56,7 +56,10 @@ A continuación se listan los equipos y elementos que tenemos para hacer montaje
 - (1) Proyector analógico, Opto Engineering, [LTPRHP3W-W][23].
 
 
+### Microscopio
 
+- (1) Microscopio Olympus con objetivos interferométricos 20X, 30X y 100X.
+- (1) Cámara CCD monocrómatica.
 
 
 [1]: https://www.baslerweb.com/en/products/cameras/area-scan-cameras/ace/aca1300-60gm/ "Basler Industrial Cameras - ace Series - acA1300-60gm"
