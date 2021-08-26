@@ -10,7 +10,7 @@ El hardware del que disponemos para montar un sistema de visión artificial es e
 - (2) Camera, Basler ace, [acA1300-200um][4], 1280 x 1024, 203fps, Monochrome. -- @(Proyecto Ultrasonido).
 - (1) Camera, EPSON, [CV1 Vision][5], 640 x 480, Monochrome. -- @(No usada).
 - (1) Camera, Nikon, [D5300][6], 6000 x 4000, 50/60fps, Color. -- @(No usada).
-- (1) Camera, FLIR, [BFS-U3-32S4C-C USB 3.0](https://www.flir.com/products/blackfly-s-usb3/?model=BFS-U3-32S4C-C)
+- (1) Camera, FLIR, [BFS-U3-32S4C-C USB 3.0](https://www.flir.com/products/blackfly-s-usb3/?model=BFS-U3-32S4C-C), 2048 x 1536, 118 fps, Color.
 
 ### Objetivos
 
