@@ -36,7 +36,7 @@ A continuación se listan los equipos y elementos que tenemos para hacer montaje
 - (2) [Rieles XT66 de 500 mm.](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=3664&pn=XT66-500 "XT66 66 mm Optical Construction Rails")
 - [Mechanical Essential Kits: Posts and accessories](https://github.com/opi-lab/lab-docs/files/3821248/ESK03-AdditionalInfo.pdf)
 - Otros elementos de optomecánica.
-
+- [Lista de elementos Thorlabs](https://github.com/opi-lab/lab-docs/files/9128396/Thorlabs.-.My.Shopping.Cart4-definitivo.pdf)
 
 ### Equipos de computo
 
