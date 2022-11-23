@@ -6,7 +6,7 @@ Aquí se encuentran algunos tutoriales básicos sobre el manejo de equipos y sof
 - [[Reconstrucción 3D por Proyección de Franjas|3D reconstruction system through fringe projection]]
 - [[Adquiriendo imágenes con Labview|Adquisicion Labview]]
 - [Instrucciones para montar las cámaras Basler Ace](https://docs.baslerweb.com/mounting-instructions-(ace-usb-30).html)
-- [Cómo disparar (trigger) las cámaras](https://docs.baslerweb.com/triggered-image-acquisition.html "Triggered Image Acquisition | Basler")
+- Cómo disparar (trigger) las cámaras [Basler](https://docs.baslerweb.com/triggered-image-acquisition.html "Triggered Image Acquisition | Basler") y las cámaras [FLIR](https://www.flir.com.mx/support-center/iis/machine-vision/application-note/configuring-synchronized-capture-with-multiple-cameras/ "Configuring Synchronized Capture with Multiple Cameras | Teledyne FLIR").
 
 ## Software
 
